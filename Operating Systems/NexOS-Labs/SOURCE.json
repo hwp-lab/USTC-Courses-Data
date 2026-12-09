@@ -1,0 +1,35 @@
+{
+  "archive_date": "2026-12-09",
+  "source_repository": "/home/wendy/nexos",
+  "source_working_branch": "AI",
+  "source_working_head": "13b02d07b384b4680eb4de209aa067b344d5a166",
+  "branches": [
+    {
+      "branch": "lab1",
+      "commit": "7d54fb7cece536e25cf213ec98936cee95304be8",
+      "commit_subject": "下载AI前保存修改",
+      "files": 98
+    },
+    {
+      "branch": "lab2",
+      "commit": "d9e939e4b5b83a04b495688847c0f29d09c3dee5",
+      "commit_subject": "保存我在lab2或当前分支的进度",
+      "files": 98
+    },
+    {
+      "branch": "lab3",
+      "commit": "5f47580211aadf79021f865629e5dfbae2c23128",
+      "commit_subject": "lab3评测通过后的更改",
+      "files": 106
+    },
+    {
+      "branch": "lab4",
+      "commit": "2cd132b8ab9d704ffbefe6f1751ed6caa3a83314",
+      "commit_subject": "hw555",
+      "files": 109
+    }
+  ],
+  "initial_template_main_commit": "c30e2e87f47dc49d6b08ce7868d7702bf08489da",
+  "target_base_main": "28c99bf33a1213589fca2dbda3c97147e1003e6a",
+  "note": "Branch snapshots extracted from Git objects without checking out or modifying the source repository"
+}

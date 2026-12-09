@@ -1,0 +1,23 @@
+{
+  "files": [
+    {
+      "branch": "lab4",
+      "path": ".vscode/settings.json",
+      "bytes": 41,
+      "reason": "Local configuration, generated build or model assets"
+    },
+    {
+      "branch": "lab4",
+      "path": "compile_commands.json",
+      "bytes": 11172,
+      "reason": "Generated compilation database with local build paths"
+    },
+    {
+      "branch": "lab4",
+      "path": "hw5_basic_report_tmp.html",
+      "bytes": 20535,
+      "reason": "Temporary HTML rendering; original Markdown report retained"
+    }
+  ],
+  "initial_main_template": "Recorded by commit ID instead of adding another largely duplicated starter snapshot"
+}

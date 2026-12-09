@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#374151"/>
+    </marker>
+    <style>
+      text { font-family: "Noto Sans SC", "Droid Sans Fallback", Arial, sans-serif; fill: #111827; }
+      .title { font-size: 24px; font-weight: 700; }
+      .box-title { font-size: 18px; font-weight: 700; }
+      .body { font-size: 14px; }
+      .small { font-size: 13px; fill: #374151; }
+      .box { fill: #f8fafc; stroke: #334155; stroke-width: 2; rx: 8; }
+      .service { fill: #eef6ff; stroke: #2563eb; }
+      .worker { fill: #f0fdf4; stroke: #16a34a; }
+      .mem { fill: #fff7ed; stroke: #ea580c; }
+      .fs { fill: #fdf2f8; stroke: #db2777; }
+      .arrow { stroke: #374151; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+      .dash { stroke-dasharray: 7 5; }
+    </style>
+  </defs>
+
+  <rect width="980" height="520" fill="#ffffff"/>
+  <text x="490" y="42" text-anchor="middle" class="title">云端 NexOS AIOS 请求路径示意图</text>
+
+  <rect x="40" y="110" width="170" height="105" class="box"/>
+  <text x="125" y="143" text-anchor="middle" class="box-title">用户程序</text>
+  <text x="125" y="171" text-anchor="middle" class="body">ai_call / ai_submit</text>
+  <text x="125" y="194" text-anchor="middle" class="small">提交 token、模型标识</text>
+
+  <rect x="285" y="95" width="230" height="135" class="box service"/>
+  <text x="400" y="128" text-anchor="middle" class="box-title">内核 AI service</text>
+  <text x="400" y="157" text-anchor="middle" class="body">请求队列 + 状态机</text>
+  <text x="400" y="181" text-anchor="middle" class="small">READY / RUNNING / DONE / FAILED</text>
+  <text x="400" y="205" text-anchor="middle" class="small">记录 owner pid、错误码、结果长度</text>
+
+  <rect x="590" y="110" width="180" height="105" class="box worker"/>
+  <text x="680" y="143" text-anchor="middle" class="box-title">ai_daemon</text>
+  <text x="680" y="171" text-anchor="middle" class="body">ai_worker_* 调用</text>
+  <text x="680" y="194" text-anchor="middle" class="small">取任务、执行推理、回写结果</text>
+
+  <rect x="805" y="110" width="135" height="105" class="box worker"/>
+  <text x="872" y="143" text-anchor="middle" class="box-title">LLM runtime</text>
+  <text x="872" y="171" text-anchor="middle" class="body">常驻模型权重</text>
+  <text x="872" y="194" text-anchor="middle" class="small">生成结果 token</text>
+
+  <rect x="150" y="330" width="260" height="115" class="box mem"/>
+  <text x="280" y="363" text-anchor="middle" class="box-title">内存管理</text>
+  <text x="280" y="392" text-anchor="middle" class="body">Lazy Allocation / COW</text>
+  <text x="280" y="416" text-anchor="middle" class="small">按需分配缓冲区、共享只读权重页</text>
+
+  <rect x="570" y="330" width="280" height="115" class="box fs"/>
+  <text x="710" y="363" text-anchor="middle" class="box-title">文件系统</text>
+  <text x="710" y="392" text-anchor="middle" class="body">模型文件、日志、用户数据</text>
+  <text x="710" y="416" text-anchor="middle" class="small">关键词 / B+ 树索引用于元数据检索</text>
+
+  <path d="M 210 162 L 285 162" class="arrow"/>
+  <text x="248" y="146" text-anchor="middle" class="small">提交请求</text>
+
+  <path d="M 515 162 L 590 162" class="arrow"/>
+  <text x="553" y="146" text-anchor="middle" class="small">分配任务</text>
+
+  <path d="M 770 162 L 805 162" class="arrow"/>
+  <text x="787" y="146" text-anchor="middle" class="small">推理</text>
+
+  <path d="M 805 198 C 710 280, 575 275, 515 205" class="arrow"/>
+  <text x="665" y="275" text-anchor="middle" class="small">结果 / 失败状态</text>
+
+  <path d="M 380 230 C 350 270, 320 300, 285 330" class="arrow dash"/>
+  <text x="318" y="284" text-anchor="middle" class="small">KV cache、缓冲区</text>
+
+  <path d="M 675 215 C 620 260, 575 292, 525 330" class="arrow dash"/>
+  <text x="593" y="282" text-anchor="middle" class="small">模型页共享</text>
+
+  <path d="M 680 215 L 700 330" class="arrow dash"/>
+  <text x="735" y="279" text-anchor="middle" class="small">读取模型 / 写日志</text>
+
+  <path d="M 515 205 C 600 265, 630 292, 660 330" class="arrow dash"/>
+  <text x="565" y="286" text-anchor="middle" class="small">状态、错误、结果文件</text>
+
+  <path d="M 285 182 C 225 230, 205 272, 205 330" class="arrow dash"/>
+  <text x="160" y="273" text-anchor="middle" class="small">copyin/copyout</text>
+</svg>
