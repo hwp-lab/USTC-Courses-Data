@@ -1,0 +1,43 @@
+{
+  "model": "models/Qwen3.5-0.8B",
+  "model_kind": "qwen3.5-text-only",
+  "prompt": "The capital of France is",
+  "prompt_tokens": [
+    760,
+    6511,
+    314,
+    9338,
+    369
+  ],
+  "expected_tokens": [
+    11751
+  ],
+  "decoded_expected": " Paris",
+  "config": {
+    "dim": 1024,
+    "hidden_dim": 3584,
+    "n_layers": 24,
+    "n_heads": 8,
+    "n_kv_heads": 2,
+    "head_dim": 256,
+    "vocab_size": 248320,
+    "seq_len": 262144,
+    "runtime_seq_len": 32,
+    "rope_theta": 10000000.0,
+    "rope_rotary_dim": 64,
+    "linear_num_k_heads": 16,
+    "linear_num_v_heads": 16,
+    "linear_key_head_dim": 128,
+    "linear_value_head_dim": 128,
+    "linear_conv_kernel": 4
+  },
+  "layer_mix": {
+    "full_attention": 6,
+    "linear_attention": 18
+  },
+  "files": {
+    "cfg_bytes": 84,
+    "embedding_bytes": 255272960,
+    "layer0_bytes": 21705472
+  }
+}

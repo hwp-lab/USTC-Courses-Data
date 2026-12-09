@@ -1,0 +1,11 @@
+{
+  "archive_date": "2026-12-09",
+  "source_path": "/home/wendy/nexos",
+  "source_branch": "AI",
+  "source_commit": "13b02d07b384b4680eb4de209aa067b344d5a166",
+  "upstream_repository": "https://cscourse.ustc.edu.cn/vdir/Gitlab/PB24111630/nexos.git",
+  "target_base_main": "f5af640aab31fab53a339497a9963eb4fab5b5b0",
+  "target_path": "Operating Systems/NexOS-AI",
+  "source_tracked_modifications": "",
+  "validation_scope": "Archive selection, file integrity and source preservation only; no build/QEMU/lab grading rerun"
+}

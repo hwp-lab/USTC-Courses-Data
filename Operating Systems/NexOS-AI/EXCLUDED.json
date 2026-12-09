@@ -1,0 +1,34 @@
+{
+  "excluded_groups": [
+    {
+      "path": ".vscode/settings.json",
+      "reason": "Local editor/agent/build/model material, not selected coursework source"
+    },
+    {
+      "path": "models/",
+      "reason": "Large teacher-supplied model weights, exported BIN assets and ZIP downloads; INFO.TXT copied separately"
+    },
+    {
+      "path": "build/",
+      "reason": "Compiled kernel/user programs and FAT16 filesystem images"
+    },
+    {
+      "path": ".compdb/",
+      "reason": "Generated compiler command database, including stale file references"
+    },
+    {
+      "path": ".git/",
+      "reason": "Repository database/history; exact source commit is recorded instead"
+    },
+    {
+      "path": ".vscode/",
+      "reason": "Local editor preferences"
+    },
+    {
+      "path": ".agents/ and .codex/",
+      "reason": "Local agent configuration; no coursework records present"
+    }
+  ],
+  "excluded_untracked_compile_database_files": 27,
+  "excluded_ignored_files": 264
+}

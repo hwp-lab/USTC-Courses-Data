@@ -1,0 +1,32 @@
+{
+  "model": "models/SmolLM2-135M-Instruct",
+  "prompt": "The capital of France is",
+  "prompt_tokens": [
+    504,
+    3575,
+    282,
+    4649,
+    314
+  ],
+  "expected_tokens": [
+    7042
+  ],
+  "config": {
+    "dim": 576,
+    "hidden_dim": 1536,
+    "n_layers": 30,
+    "n_heads": 9,
+    "n_kv_heads": 3,
+    "vocab_size": 49152,
+    "seq_len": 8192,
+    "runtime_seq_len": 256,
+    "rope_theta": 100000.0,
+    "rms_eps": 1e-05
+  },
+  "files": {
+    "cfg_bytes": 48,
+    "embedding_bytes": 28508160,
+    "layer_blob_bytes": 3564288
+  },
+  "decoded_expected": " Paris"
+}

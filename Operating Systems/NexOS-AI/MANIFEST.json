@@ -1,0 +1,913 @@
+{
+  "files": [
+    {
+      "source": "/home/wendy/nexos/.gitignore",
+      "archive_path": ".gitignore",
+      "bytes": 166,
+      "sha256": "36ac46bebae3d146983249c9437303737539a94a7d1b08f19cb4e9303ca01983",
+      "blob_oid": "e7b3c9328dc9dd8d28cfb71c89296e347cba5494",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/Makefile",
+      "archive_path": "Makefile",
+      "bytes": 11093,
+      "sha256": "8e7c9d21e77329f6f1354838d3021648f4161c4d203a891dd15921f3ead08c69",
+      "blob_oid": "e0409ae9d6321a225b2e3df0702d5dddd97c0bb6",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/README.md",
+      "archive_path": "README.md",
+      "bytes": 11211,
+      "sha256": "f44610e932d2dce6675c223983a5cd1a16858786c5fb6bf69a7a263ed929d7f4",
+      "blob_oid": "a840e4ec4296524652d3fa4304c52e7a48799b32",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/hw2.md",
+      "archive_path": "hw2.md",
+      "bytes": 7109,
+      "sha256": "cba292a7415b2fa7d042d65baff796dfe7442ea82c25ac4090433a686ff381dd",
+      "blob_oid": "670722326fbeee16b615a04b91e6dee9fb7c2a3a",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/arch/riscv/entry.S",
+      "archive_path": "kernel/arch/riscv/entry.S",
+      "bytes": 623,
+      "sha256": "b05b98eb318bf630c98b8dab19f435b8aec16829ed797926445e69232e71404e",
+      "blob_oid": "aebbb32d60c83d3f7f181f5456c0c73eb02ebbba",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/arch/riscv/kernelvec.S",
+      "archive_path": "kernel/arch/riscv/kernelvec.S",
+      "bytes": 1438,
+      "sha256": "6c467ac6b06a48765e6081389e048f01f6b68af78016cb0574a38baa5d88a6f2",
+      "blob_oid": "561d120e480414e5119279ded591e247521721d6",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/arch/riscv/start.c",
+      "archive_path": "kernel/arch/riscv/start.c",
+      "bytes": 2615,
+      "sha256": "21b10e943fc36f81b7946946abb7a7efdf8980c105aaaf70e36c05af9c3c2826",
+      "blob_oid": "46ba9400af1eab5bb50843f3f08fa4f9fd0f6c1a",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/arch/riscv/swtch.S",
+      "archive_path": "kernel/arch/riscv/swtch.S",
+      "bytes": 551,
+      "sha256": "d6f68644821f5e02b6d2208e19408976283fc5381252c6ec0bc85dd43de7cf23",
+      "blob_oid": "fed1cab96a65765cc9dc8cf149f8ee0e43d1ac82",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/arch/riscv/timervec.S",
+      "archive_path": "kernel/arch/riscv/timervec.S",
+      "bytes": 877,
+      "sha256": "2c338088276461a48579d53817c7eec716b1cd44a4a638372c9513bac613e04e",
+      "blob_oid": "347225489913d0feadbd0ec2133298a5bced192d",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/arch/riscv/trampoline.S",
+      "archive_path": "kernel/arch/riscv/trampoline.S",
+      "bytes": 2614,
+      "sha256": "2abee2d8a7239ef3cc64d153b2712ee4a9ac38841c876cd4929671fc3bffc259",
+      "blob_oid": "677982dbdf018b6146c8fc074fdb46f47aa0579f",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/core/bio.c",
+      "archive_path": "kernel/core/bio.c",
+      "bytes": 2032,
+      "sha256": "345dfba803426f17902c353f42d72f05e3657f16dff0c301e97aaaa0910a1e3e",
+      "blob_oid": "fe1a9d9bb1d22253efbbbaa5394594f2efc6d294",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/core/console.c",
+      "archive_path": "kernel/core/console.c",
+      "bytes": 3140,
+      "sha256": "cfadfea20c1351d89adb3a05a70def77a88c4498687742d9d716df1e301b796b",
+      "blob_oid": "ec3fc56450eae20964ce3359698c142f033c9c31",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/core/cpu.c",
+      "archive_path": "kernel/core/cpu.c",
+      "bytes": 291,
+      "sha256": "38b23be6da6bf23ad5668be7cdcf80308b0a8ad426b3027846a8373b0eba2dfc",
+      "blob_oid": "208fc327b0ee865afd27f1eb59f8d06281340ec0",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/core/file.c",
+      "archive_path": "kernel/core/file.c",
+      "bytes": 4965,
+      "sha256": "b4f87fe1efc106a45637ae0e597b0167f49f7e314587bb6aa32733f9084ba388",
+      "blob_oid": "cd845ff91275e1c152c6e36d41f92e7391b441f7",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/core/intr.c",
+      "archive_path": "kernel/core/intr.c",
+      "bytes": 583,
+      "sha256": "43e7e837cb53cde3ba75085001ba4583ee32ae0fcbd8d610d164f9b804497788",
+      "blob_oid": "75c3695d479760559f424328fbf4fad1fcfa4a72",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/core/kalloc.c",
+      "archive_path": "kernel/core/kalloc.c",
+      "bytes": 1503,
+      "sha256": "e792bf4e139940d486636404ecefb4969ed8549571ee4fd9063cc96c90c4a366",
+      "blob_oid": "b926626ca831d047fa598cc9f9b4a7fc6020dfaa",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/core/main.c",
+      "archive_path": "kernel/core/main.c",
+      "bytes": 1377,
+      "sha256": "58425bd391b794bcb8ae150984d974ee994f7ed34f91a1e2bd7621d9c136103d",
+      "blob_oid": "66be0f890e6e8eb62e35c937656c4e479546087d",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/core/pipe.c",
+      "archive_path": "kernel/core/pipe.c",
+      "bytes": 2850,
+      "sha256": "88c011f480b5edc3ccd8055d1feb24b52b82307101a0d1cc9692499e70ab79bc",
+      "blob_oid": "9eb632462565a937ca093336eb6673061fc17a6f",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/core/proc.c",
+      "archive_path": "kernel/core/proc.c",
+      "bytes": 23179,
+      "sha256": "e37627ba64a979fb3015448d1c1eea64b7fe84edff19a939427c76df94e16006",
+      "blob_oid": "a737db084de9f14b81078c54be5a8d5a2b2259f3",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/core/sleeplock.c",
+      "archive_path": "kernel/core/sleeplock.c",
+      "bytes": 1487,
+      "sha256": "367a510cd3212b507b91057078c7814f540fc46cbb27c110bffb523a0a5897ab",
+      "blob_oid": "b9cefdc74fca31ecf3158fb6bdcebe2e93d921ec",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/core/spinlock.c",
+      "archive_path": "kernel/core/spinlock.c",
+      "bytes": 947,
+      "sha256": "90e7c8636fc4b1e58e9c4a1330697aeb43c5285ee755ea2f95bd257fba43b841",
+      "blob_oid": "14cbf2b64441c61d071b0871e83bbc987bb2f9a1",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/core/syscall.c",
+      "archive_path": "kernel/core/syscall.c",
+      "bytes": 14022,
+      "sha256": "f829396ea440097f6b3864e78491625aafb6fc6a9b776c6adb6f94a9787ea0ec",
+      "blob_oid": "8d9b7aace85e9eaa9b8424d6ddfbf45c81b1dd16",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/core/trap.c",
+      "archive_path": "kernel/core/trap.c",
+      "bytes": 5826,
+      "sha256": "5471ae6adb9bfead64de4eefa4fefbd5f28a1d71159d1d48795d845d3f0516b3",
+      "blob_oid": "8826127f321be1396de5d6ac0cd839ba8200557e",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/core/vm.c",
+      "archive_path": "kernel/core/vm.c",
+      "bytes": 10670,
+      "sha256": "d47e92405d05d35ae93d4509a90ac5f4f0a6cc1e0adf1724ae7941180f66c2fe",
+      "blob_oid": "9eacbcafe9b4b44eee830fc2e815cba584fcfa01",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/drivers/plic.c",
+      "archive_path": "kernel/drivers/plic.c",
+      "bytes": 1345,
+      "sha256": "f3cbec522889afcb0e001c5107e3d6238b514193c22613080d6839f949eb99d7",
+      "blob_oid": "712e6f174f308c53c982dd90ffe7f2f9d086ec33",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/drivers/uart.c",
+      "archive_path": "kernel/drivers/uart.c",
+      "bytes": 3768,
+      "sha256": "89365c9707d4b78a59a33d8512b6a5aad934ab033b1c4acd0b1268cccd6451dd",
+      "blob_oid": "42f80d249a83e900942e349c0ffff522fb4d5720",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/drivers/virtio_disk.c",
+      "archive_path": "kernel/drivers/virtio_disk.c",
+      "bytes": 6740,
+      "sha256": "70823e0d3da095edbe13c5150e55383a5f529a53fd898487533f507bd5353ed4",
+      "blob_oid": "8f7cdfd6d50b2d55b7c428d5cff0b6e4717be197",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/fs/fs.c",
+      "archive_path": "kernel/fs/fs.c",
+      "bytes": 19642,
+      "sha256": "ec7bd621af9d87e0ab8f5aa06494947209f89f3f827c545b89d8d7329ad6e43b",
+      "blob_oid": "df2d66dd73501456fd5f941129e94aad12a6d058",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/include/buf.h",
+      "archive_path": "kernel/include/buf.h",
+      "bytes": 529,
+      "sha256": "7e86f824f5aec1370ebfa6814d69c41e23cac06c30b4d9b4af09beb73f77a6ae",
+      "blob_oid": "ebddbb4edbeb4ee5b21816a6eaa626a400003b61",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/include/cpu.h",
+      "archive_path": "kernel/include/cpu.h",
+      "bytes": 464,
+      "sha256": "8f5f1b1e5b26d603b749a4b1b4e822e5cceec81f35bc06d6f10c88eae43e9bc3",
+      "blob_oid": "efddcf4ba60bf64f56608e3be3ba07aac770ab08",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/include/defs.h",
+      "archive_path": "kernel/include/defs.h",
+      "bytes": 3950,
+      "sha256": "be370b6f9c2596fe90e05bdc3e30899992d32f4a9d78e18162b273edd08950e6",
+      "blob_oid": "6025c00268dcf4e81685042b1e17ca4cf46813db",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/include/elf.h",
+      "archive_path": "kernel/include/elf.h",
+      "bytes": 892,
+      "sha256": "ab3d72bb9d138c95d888123802389b64a8a8816d5e4bbfd29054a299149d7188",
+      "blob_oid": "f8c31029e76033f566ed2ad0c039eaddab95f961",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/include/fcntl.h",
+      "archive_path": "kernel/include/fcntl.h",
+      "bytes": 164,
+      "sha256": "7679427b6559014f1a6d8090ed7efd633c389439d183b5de9b56225bd6020373",
+      "blob_oid": "d1806ddfabd39ee5049614c4c97e8407218bcd43",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/include/file.h",
+      "archive_path": "kernel/include/file.h",
+      "bytes": 881,
+      "sha256": "dc6730f72fc962eab927a80ffb0ca5fefb60e442b825d454431bc171f744367d",
+      "blob_oid": "a1785f05b9aece1abf8624d1ec9004e1a1412515",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/include/fs.h",
+      "archive_path": "kernel/include/fs.h",
+      "bytes": 1301,
+      "sha256": "d325b6bad51bd082382a533f0cb80e5e1df0ba812bebc359a780bbc398839e6c",
+      "blob_oid": "39f818c23cf388a1685509b1691344226ac9426b",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/include/log.h",
+      "archive_path": "kernel/include/log.h",
+      "bytes": 3028,
+      "sha256": "4e973e650c8fe7fad65a9f67a908106e1a2d9e5fcd5e3a9fc9e01f433fa8d416",
+      "blob_oid": "c7a154f7db17c05ba517fade22247c2468319c52",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/include/memlayout.h",
+      "archive_path": "kernel/include/memlayout.h",
+      "bytes": 1263,
+      "sha256": "2b1c3858a9e88304fc8fcc1e30ef3d116b1e66c4ea1f6206bab7547ad8b99c8a",
+      "blob_oid": "e3670aa89887551f75efb57717a528129d7a1e50",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/include/param.h",
+      "archive_path": "kernel/include/param.h",
+      "bytes": 269,
+      "sha256": "9433e72cef55bd3b1458876adf0ca69e1e0171217e1cd01e5f60da5eb5aa5787",
+      "blob_oid": "e41972180ca5f15025a15138481642b3e24beeb9",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/include/proc.h",
+      "archive_path": "kernel/include/proc.h",
+      "bytes": 3474,
+      "sha256": "11d336374681d5d4e51a1e67389ea94e9651ad8d3daac12af766c2003a6eb324",
+      "blob_oid": "6fbf4af75922db593e56a5371bc559f8e4c081e2",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/include/riscv.h",
+      "archive_path": "kernel/include/riscv.h",
+      "bytes": 5977,
+      "sha256": "d7573b41163b38dfcf81a5bd2e877e6d105a2fc961f5a1452fecead89e930710",
+      "blob_oid": "6896efc4f63daf933a751174e6b9786427e93329",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/include/sleeplock.h",
+      "archive_path": "kernel/include/sleeplock.h",
+      "bytes": 453,
+      "sha256": "cee143eb7f86709770088917d806fee1cb304d90d71ae0fee5186f48d0232035",
+      "blob_oid": "54b719e8d69e1e3a15ef9c836a9bbea0c7dcf064",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/include/spinlock.h",
+      "archive_path": "kernel/include/spinlock.h",
+      "bytes": 431,
+      "sha256": "5eae99e37f68710f4fe33ddb74abb91aa33e907d0044302cd6e936f2bff0b6f6",
+      "blob_oid": "af1021f3253da1782d6ab83dcef0a7459d6cf7f2",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/include/stat.h",
+      "archive_path": "kernel/include/stat.h",
+      "bytes": 161,
+      "sha256": "964e42f3f77fb4ff2eaeca023dbabb718646c0c05f6acce98c5df19da94f1d1a",
+      "blob_oid": "d3a4a48bab772bcd7c96b9ffa4134d8357746ce0",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/include/syscall.h",
+      "archive_path": "kernel/include/syscall.h",
+      "bytes": 499,
+      "sha256": "d5f087c324773d4ac564b69ddfa37bfefbeaf1a66b65e4a53d4cc11d8b600cf4",
+      "blob_oid": "46a751b4b8d61fb107e0f31d8dd5cecc6788c262",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/include/trap.h",
+      "archive_path": "kernel/include/trap.h",
+      "bytes": 69,
+      "sha256": "f63bc41be9598e51506f09af301d6cebf9ec8c9d636df5febb106377545e9898",
+      "blob_oid": "5667b355bef8fd6a6340dcc32e9af5cf31e50305",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/include/types.h",
+      "archive_path": "kernel/include/types.h",
+      "bytes": 873,
+      "sha256": "9f26544a10eda0d51b6969b3883d6e3a164b9c1600ffeff23c71288ac361ffac",
+      "blob_oid": "e220d5ada7ed23fa7c4b04f6cc938a38feb6e5b3",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/include/virtio.h",
+      "archive_path": "kernel/include/virtio.h",
+      "bytes": 1767,
+      "sha256": "9297b9e31ec53650d13e4a6906e39b61937a2853e35e712dcc6277c4145b7982",
+      "blob_oid": "3b0460c4cf9d7559b88f8547ac980b79ba2b30e5",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/ld/kernel.ld",
+      "archive_path": "kernel/ld/kernel.ld",
+      "bytes": 694,
+      "sha256": "c966312dcfb4545430b859f1ed242ea605162b1fd155a4bd3288857fd6b98435",
+      "blob_oid": "20153b73a2d538ec61023139a567dbcb38ad9bb5",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/lib/printf.c",
+      "archive_path": "kernel/lib/printf.c",
+      "bytes": 4352,
+      "sha256": "61b2c2e8452eb22a1d527df1007e0c912143a2bc0f2cc975c6f93267aec0fb48",
+      "blob_oid": "38c274973aec717c8cfc1c519f26b1eb1c738439",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/kernel/lib/string.c",
+      "archive_path": "kernel/lib/string.c",
+      "bytes": 559,
+      "sha256": "b93eaaefa5085555b35d1a4acdfdae51ca8966049ba8f8f139e25126aa995d18",
+      "blob_oid": "f7418e67e664cd2f083892f37fcc0826c897fd86",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/tools/ccwrap.py",
+      "archive_path": "tools/ccwrap.py",
+      "bytes": 1712,
+      "sha256": "4080d606dba1ebea9fc6f8918adb1957faf3125e5c78c883a4994e07be76057a",
+      "blob_oid": "fe6d86bfb2fdf4bd57e6b17cff39207e0e1636e4",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/tools/fat16_pack.py",
+      "archive_path": "tools/fat16_pack.py",
+      "bytes": 8697,
+      "sha256": "8d78e7cbb85586e8224eb95633fa20ea55db526970985cdc1bbfc5a3dad7038b",
+      "blob_oid": "ced3063a43b7d9948939824b87f53c9da2b86133",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/tools/merge_compdb.py",
+      "archive_path": "tools/merge_compdb.py",
+      "bytes": 869,
+      "sha256": "21833a10db0735f1690b5d8fc2c141cd33ab6f26e45343f1fd36632ff75559d5",
+      "blob_oid": "91dacefca64fd57c7e0b0442d09e8b0b7f37ab88",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/tools/mkfsimg.py",
+      "archive_path": "tools/mkfsimg.py",
+      "bytes": 13873,
+      "sha256": "103d24ef23245e62800e8d3be0b2cfcc4d82ea11c3f79bf2967ae006eff972a6",
+      "blob_oid": "fd9c4ad20911c4a7cd71dbfb71c847bb1d51ef70",
+      "git_mode": "100755",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/tools/sched_matrix.sh",
+      "archive_path": "tools/sched_matrix.sh",
+      "bytes": 2664,
+      "sha256": "826ad31c889c03e78cfca96dc5c04e2fb60f95fcd017e6727d2a9918e1492480",
+      "blob_oid": "afd4456b98269346dd1709a7f6a6c3005014c04a",
+      "git_mode": "100755",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/tools/tokenizers/QWEN/tokenizer.json",
+      "archive_path": "tools/tokenizers/QWEN/tokenizer.json",
+      "bytes": 12807982,
+      "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+      "blob_oid": "3db80ca5ce55ecec79ba2de55e6bce256d32bc78",
+      "git_mode": "100644",
+      "category": "tokenizer-asset"
+    },
+    {
+      "source": "/home/wendy/nexos/tools/tokenizers/SMOL/tokenizer.json",
+      "archive_path": "tools/tokenizers/SMOL/tokenizer.json",
+      "bytes": 2104556,
+      "sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+      "blob_oid": "f922b1797f0c88e71addc8393787831f2477a4bd",
+      "git_mode": "100644",
+      "category": "tokenizer-asset"
+    },
+    {
+      "source": "/home/wendy/nexos/tools/translate_llm_io.py",
+      "archive_path": "tools/translate_llm_io.py",
+      "bytes": 7071,
+      "sha256": "77ca298a11b4af8eff374c1c1bfebbc4c65e1d2fa7165fa8c2329b8e7ff35a66",
+      "blob_oid": "e3dc314dda9d4dd52b7068e9805a4e22c092a913",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/cat.c",
+      "archive_path": "user/cat.c",
+      "bytes": 884,
+      "sha256": "5783fb1c80e4994379c94ff498590e44bbea3f35807a9be96d8df7f5db4827e0",
+      "blob_oid": "906777ba0988bc02d3b976e96273a67d55d95e8b",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/echo.c",
+      "archive_path": "user/echo.c",
+      "bytes": 217,
+      "sha256": "8ffdd7888be18ff7fab45b90ec58037377e7f92394f182d378a1b7f6c9318bec",
+      "blob_oid": "df7cf279ca7a040ea9846cd134692d030b689800",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/entry.S",
+      "archive_path": "user/entry.S",
+      "bytes": 184,
+      "sha256": "2173d10bc482cddbf8c1e41d95e0f78ca79d09e0817b1b1fb2a043780a7c587c",
+      "blob_oid": "a32d5be310a05d2f28b95c7fb6aaa01f57f0fed5",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/find.c",
+      "archive_path": "user/find.c",
+      "bytes": 1784,
+      "sha256": "d90eef548a109e4abef0736b2a8dc67b51babb63751dbf1e1fc3312e1ec9851d",
+      "blob_oid": "d29c24e7c1a5a4709bc9a72192534e14905618b9",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/forktest.c",
+      "archive_path": "user/forktest.c",
+      "bytes": 800,
+      "sha256": "ebb0c180068902d76a82fa39e77bd7adc43c1ac350b73b49aee8c9be78b2a66a",
+      "blob_oid": "3e8375dd32e556eb0bf8692cee26737b89f6eef2",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/fstat.c",
+      "archive_path": "user/fstat.c",
+      "bytes": 828,
+      "sha256": "ef89ecd4817517f6a7a2b14791f4a2d3cb4759d8178c2e1d3e11c7dcd16bf30c",
+      "blob_oid": "05c37e7c2db579832026a6123d1c29a0826bb655",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/fstest.c",
+      "archive_path": "user/fstest.c",
+      "bytes": 1813,
+      "sha256": "b5910120586ba35e73ffd75ced709b824aa81b394b6b12efc5ed2159b03e08a4",
+      "blob_oid": "15a3e06b5864d8ed1e83655201bc29b210e84537",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/grep.c",
+      "archive_path": "user/grep.c",
+      "bytes": 2638,
+      "sha256": "145d0eca78f3f81b9e43e93994383a2e027848307f906ccd22a36469a2892500",
+      "blob_oid": "9a117bc5a2ef42be5f627bc257be758cd95da20b",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/hello.c",
+      "archive_path": "user/hello.c",
+      "bytes": 590,
+      "sha256": "c0db8b94ab4c2308fc7b5ec48ac51faf5cfae980e69749e813fde667b05c2670",
+      "blob_oid": "47fb6c61aa813a12cb3c3092458e6b4fc25bb323",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/init.c",
+      "archive_path": "user/init.c",
+      "bytes": 516,
+      "sha256": "c9afb020dcc46935a4b485eb9606469831bf8336caf1034163be70b7e0a28272",
+      "blob_oid": "056fcbe7f07b90493faa0da4bb32457e45f3ba5e",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/kill.c",
+      "archive_path": "user/kill.c",
+      "bytes": 835,
+      "sha256": "14ee0f1179a1f3cffd9c4aaf920aaf868ec7bf746824700d990c555d0fe3d89a",
+      "blob_oid": "7ead28e82bb26e0ba4f17201512d04eff3426701",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/killer.c",
+      "archive_path": "user/killer.c",
+      "bytes": 653,
+      "sha256": "f27966bf5bb0424645497efed0cff4b297ceba519c135dddce07a80072a30098",
+      "blob_oid": "255814654b3d4490e9f85549c74b3fec738e2fda",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/llmrun_qwen.c",
+      "archive_path": "user/llmrun_qwen.c",
+      "bytes": 14035,
+      "sha256": "14d84980771b7e2498b849a11a9d3f40b9eca93a9f3cdb0660fae44c013fc1b2",
+      "blob_oid": "98c6dcc4c2e5ac7786083022d57a0e634d35f977",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/llmrun_smol.c",
+      "archive_path": "user/llmrun_smol.c",
+      "bytes": 6893,
+      "sha256": "0dc32313a61652840b9eb1c4e3446f8751dd7151b2a389873d15dfc707ed396a",
+      "blob_oid": "e4c022009d90bc866ac34e9871a5028680314453",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/llmrun_support.c",
+      "archive_path": "user/llmrun_support.c",
+      "bytes": 29803,
+      "sha256": "d2c11fdba072868fdbe9dff386ef86289eecba1d878d224f04426d7af2700497",
+      "blob_oid": "89b20fc6a726fcf90f74481fc1d5b4536af8f9b1",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/llmrun_support.h",
+      "archive_path": "user/llmrun_support.h",
+      "bytes": 21045,
+      "sha256": "f5c465ef4812347a5ba5e40f62087ad59f0866c498667523f4c9a7773cb391e9",
+      "blob_oid": "6122a39bddbdc5aac7ce4c15e491ca442bd661de",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/ln.c",
+      "archive_path": "user/ln.c",
+      "bytes": 290,
+      "sha256": "0e237dc72212d2f80a9f11f30f26c9a58907042fca07552ebd33ab7a2aa3e227",
+      "blob_oid": "358ed8c6edbb0fb4c992c702349e99f57c8c8134",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/logtest.c",
+      "archive_path": "user/logtest.c",
+      "bytes": 750,
+      "sha256": "715d77057a228a26a6caeb40a1e66e472717754aef04fd585666e76ed7848fda",
+      "blob_oid": "c7eab36cfb59d600e6feb905d8fcb3926de9b0e0",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/ls.c",
+      "archive_path": "user/ls.c",
+      "bytes": 3167,
+      "sha256": "67aa3bf4118375f3d13689a028e356206eaaf7dde4f950d62b7d58acd711bbf7",
+      "blob_oid": "97763ba2dae46a08af65fc9fa246a97187f2ebf6",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/mkdir.c",
+      "archive_path": "user/mkdir.c",
+      "bytes": 370,
+      "sha256": "81fc372f666e6085415509922f2974c6ae1a07f72e067a1ad40727a09857ca0a",
+      "blob_oid": "442155715e10bf142e8bf9a10adccb1665715259",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/pid.c",
+      "archive_path": "user/pid.c",
+      "bytes": 189,
+      "sha256": "88d197335961e118f58673871faa44d0489083ea865963c9fe8a9b735618e864",
+      "blob_oid": "4673f7d61cddb9a9549322fc7be34dec243aa437",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/pingpong.c",
+      "archive_path": "user/pingpong.c",
+      "bytes": 1187,
+      "sha256": "82624d7061c8f614a9c57804844ec6c243bca715f654cad300a353282c2db606",
+      "blob_oid": "a60b5c4750dee0c34699889d301393f9319f16d0",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/printf.c",
+      "archive_path": "user/printf.c",
+      "bytes": 3092,
+      "sha256": "fac5e7db6e814f9372674f11fe1f37db46d688aee80b61deb92751f7670d86cb",
+      "blob_oid": "13a4a7dad3e8bea9870be32ca052ad88ce6629e0",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/prompt.txt",
+      "archive_path": "user/prompt.txt",
+      "bytes": 57,
+      "sha256": "ca7e78e2043a4433995a37000fa89c00668237d9fab3a561756e44a6a53cd6ea",
+      "blob_oid": "8b34c429a11dc74201549462b661c742be0095a2",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/quiet.c",
+      "archive_path": "user/quiet.c",
+      "bytes": 51,
+      "sha256": "b35942fceb7673c2274169bff77be79a624148a2bb76ae55d090e975e8320e95",
+      "blob_oid": "c77a5f133612c43fa00873fa0efce44e1604671f",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/rm.c",
+      "archive_path": "user/rm.c",
+      "bytes": 365,
+      "sha256": "c75cca7925d62bb8708813d0babb7f8ddea0c207d4370e3aaab976a334bd5f3b",
+      "blob_oid": "1c4cc4b09fda337a2d46b8d2d580fca500c1c546",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/sh.c",
+      "archive_path": "user/sh.c",
+      "bytes": 3276,
+      "sha256": "c30dbe335a81e4835036a622cc39cd533dcce865459bf55e4b11d296de443f9e",
+      "blob_oid": "3526ffee019fe9ab8d4ffc543953cb80babd4aec",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/sleep.c",
+      "archive_path": "user/sleep.c",
+      "bytes": 837,
+      "sha256": "bd1b0f8bc6f28bf8f8e95ca0280262bba758a3cf3f7b6d67a1225d2b99592b11",
+      "blob_oid": "d0883305713a098b28e8b47dbf82f554acf6f7d9",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/stressdisk.c",
+      "archive_path": "user/stressdisk.c",
+      "bytes": 1579,
+      "sha256": "b62011fa52461c9bed8151b909eea83127aa405c6bd264602181119b5da71ce8",
+      "blob_oid": "99403e883f8d5f252c0051bb307c83c734510e88",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/stressio.c",
+      "archive_path": "user/stressio.c",
+      "bytes": 936,
+      "sha256": "fc96c00fc389c9482f5139cb7888b756a6d7d82ee07be15acf3a83e4c8f4c9e1",
+      "blob_oid": "1559edbee441cb017536a9d0db188e273839e74b",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/stsched.c",
+      "archive_path": "user/stsched.c",
+      "bytes": 1436,
+      "sha256": "6de0c1498ccb035a0de28c2a458fc218be4e6025aae8db4c9d49dc294fa353c8",
+      "blob_oid": "13080fb8f5d3c8ea81fdae9c8add40010da9e59c",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/syscall.c",
+      "archive_path": "user/syscall.c",
+      "bytes": 2256,
+      "sha256": "4c70556b9a05f657b5b6b88bdf1ac229eb8dd007ce682c62833e429c88bab5ef",
+      "blob_oid": "11216bcae18d8fd5db6ec9ce44fde33b1f117671",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/timerdemo.c",
+      "archive_path": "user/timerdemo.c",
+      "bytes": 1181,
+      "sha256": "581f1551b4ddbd79a77ed685eb6b918bda7339cd49fa03db336cacd55291d6c2",
+      "blob_oid": "0bf0c61c3d7d1a6266edc1547f818fc9a5dd6fc2",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/touch.c",
+      "archive_path": "user/touch.c",
+      "bytes": 577,
+      "sha256": "c4f83c2894cdc7358f28783e71acc505bda9d4c1add4459a9e9995b960648dec",
+      "blob_oid": "2250eeabc7f81877ef0c94c287ed9371279254f1",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/ulib.c",
+      "archive_path": "user/ulib.c",
+      "bytes": 2384,
+      "sha256": "50dfd883637c0c25578227976200bc971fc6e1022c08604e04fb3a716193ed8d",
+      "blob_oid": "b4c9dc6217e037e3e8220f61345cc9c87500cc78",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/uptime.c",
+      "archive_path": "user/uptime.c",
+      "bytes": 196,
+      "sha256": "2a5dfd54d83d9cc3b0b8f5383612bf9782759f1fa810dd64f786a0040e31d6cf",
+      "blob_oid": "02f8a8636b6366721cc46c40aae29d6fdf8f9be5",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/user.h",
+      "archive_path": "user/user.h",
+      "bytes": 2394,
+      "sha256": "0525628f532dd736b325e51a60a630aeb08ea810f57e2f1e568d3df1280af852",
+      "blob_oid": "e2da59941a4d9d58540009bade22f001c131825f",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/user.ld",
+      "archive_path": "user/user.ld",
+      "bytes": 525,
+      "sha256": "2f2c8c7ad12426f1d8fc60cce465524218b586762ba2ceefd8be06374b6435a0",
+      "blob_oid": "a559e9f5e847cbf1895e7dc2852714025a37a9d8",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/wc.c",
+      "archive_path": "user/wc.c",
+      "bytes": 1722,
+      "sha256": "bbd42ce8aefb4a0c97a907c34116b239b705d673c7ae50ef01d7f08dedaf1d74",
+      "blob_oid": "b66206cd1e71b34d1c5fe2eb8086e1f6cb4e7fc1",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/xargs.c",
+      "archive_path": "user/xargs.c",
+      "bytes": 1520,
+      "sha256": "dcbb5377c567e100a2d5b77bf7a815ec1ef9ad9bff6bdf2d3ae95b0d2d055d68",
+      "blob_oid": "afafd31f063a4e2c697037a95f2a8c4abf5b6a6f",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/user/zombie.c",
+      "archive_path": "user/zombie.c",
+      "bytes": 389,
+      "sha256": "5db2e0da6e18e61a2abf381a876d698504266c9d90d60712b9542af4fd94d7b2",
+      "blob_oid": "71654e13e34bf20a3777538bb507410670f920f5",
+      "git_mode": "100644",
+      "category": "course-source-or-document"
+    },
+    {
+      "source": "/home/wendy/nexos/models/SMOL/INFO.TXT",
+      "archive_path": "model-info/SMOL/INFO.TXT",
+      "bytes": 572,
+      "sha256": "f7ca2133f84eed31c2842daabfdba37fca2bf454822f2642a45682ec6680bc08",
+      "blob_oid": "8b63166fd016983f5080960546da294c7b8b3a1d",
+      "git_mode": "100644",
+      "category": "model-metadata-no-weights"
+    },
+    {
+      "source": "/home/wendy/nexos/models/QWEN/INFO.TXT",
+      "archive_path": "model-info/QWEN/INFO.TXT",
+      "bytes": 859,
+      "sha256": "2e7992e61134b4c767da9290df33349458ac5684dfa3db3c0c3064746d44c423",
+      "blob_oid": "92ca59bc55e23dc64eceed675d2bdeaade9ee06b",
+      "git_mode": "100644",
+      "category": "model-metadata-no-weights"
+    }
+  ]
+}
