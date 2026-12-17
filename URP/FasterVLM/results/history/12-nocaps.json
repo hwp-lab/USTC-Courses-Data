@@ -1,0 +1,29 @@
+{
+  "experiment": "M3",
+  "method": "FasterVLM",
+  "dataset": "NoCaps validation",
+  "seed": 45,
+  "sample_count": 1000,
+  "prompt": "Describe the image in one sentence.",
+  "load_4bit": true,
+  "use_cache": true,
+  "do_sample": false,
+  "max_new_tokens": 64,
+  "warmup_samples": 5,
+  "image_token_start": 35,
+  "image_token_count": 576,
+  "kept_visual_tokens": 288,
+  "llm_attention_class": "LlamaSdpaAttention",
+  "versions": {
+    "torch": "2.1.2",
+    "transformers": "4.37.2",
+    "bitsandbytes": "0.45.5"
+  },
+  "mean_seconds": 0.8802178712035529,
+  "median_seconds": 0.8582786789629608,
+  "max_peak_allocated_mib": 5531.662109375,
+  "mean_generated_tokens": 19.415,
+  "timing_scope": "CUDA-synchronized generation including image encoding and pruning; excludes loading, preprocessing, tokenization and CIDEr",
+  "cider": 1.0049969050509662,
+  "cider_x100": 100.49969050509662
+}

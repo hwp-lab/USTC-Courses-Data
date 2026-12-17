@@ -1,0 +1,43 @@
+{
+  "configuration": {
+    "case": "M1-Baseline-576-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 576,
+    "strategy": "baseline",
+    "seed": null,
+    "important_ratio": 0.5
+  },
+  "aggregate": {
+    "method": "VisPruner",
+    "dataset": "aokvqa",
+    "model_size": "7b",
+    "samples": 1145,
+    "visual_tokens": 576,
+    "visual_pruning": false,
+    "warmup_samples": 5,
+    "quality_x100": 75.54585152838428,
+    "mean_seconds": 0.2454622780847237,
+    "median_seconds": 0.24563475511968136,
+    "peak_allocated_mib": 5843.9599609375
+  },
+  "summary": {
+    "experiment": "M1",
+    "method": "VisPruner",
+    "dataset": "A-OKVQA validation",
+    "samples": 1145,
+    "correct": 865,
+    "accuracy": 0.7554585152838428,
+    "requested_visual_tokens": 576,
+    "important_ratio": 0.5,
+    "warmup_samples": 5,
+    "timing_scope": "synchronized model.generate including image encoding; excludes data loading, preprocessing, tokenization and model loading",
+    "reported_visual_tokens": [
+      "576"
+    ],
+    "mean_generate_seconds": 0.2454622780847237,
+    "median_generate_seconds": 0.24563475511968136,
+    "max_peak_allocated_mib": 5843.9599609375
+  }
+}

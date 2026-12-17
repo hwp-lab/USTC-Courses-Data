@@ -1,0 +1,47 @@
+{
+  "round1": {
+    "experiment": "M1",
+    "method": "VisPruner",
+    "dataset": "A-OKVQA validation",
+    "samples": 1145,
+    "correct": 878,
+    "accuracy": 0.7668122270742358,
+    "requested_visual_tokens": 288,
+    "important_ratio": 0.5,
+    "warmup_samples": 5,
+    "timing_scope": "synchronized model.generate including image encoding; excludes data loading, preprocessing, tokenization and model loading",
+    "mean_generate_seconds": 0.2111202732639542,
+    "median_generate_seconds": 0.21284032985568047,
+    "max_peak_allocated_mib": 5611.1513671875
+  },
+  "round2": {
+    "experiment": "M1",
+    "method": "VisPruner",
+    "dataset": "A-OKVQA validation",
+    "samples": 1145,
+    "correct": 878,
+    "accuracy": 0.7668122270742358,
+    "requested_visual_tokens": 288,
+    "important_ratio": 0.5,
+    "warmup_samples": 5,
+    "timing_scope": "synchronized model.generate including image encoding; excludes data loading, preprocessing, tokenization and model loading",
+    "mean_generate_seconds": 0.2118627040895052,
+    "median_generate_seconds": 0.2135941358283162,
+    "max_peak_allocated_mib": 5611.1513671875
+  },
+  "round3": {
+    "experiment": "M1",
+    "method": "VisPruner",
+    "dataset": "A-OKVQA validation",
+    "samples": 1145,
+    "correct": 878,
+    "accuracy": 0.7668122270742358,
+    "requested_visual_tokens": 288,
+    "important_ratio": 0.5,
+    "warmup_samples": 5,
+    "timing_scope": "synchronized model.generate including image encoding; excludes data loading, preprocessing, tokenization and model loading",
+    "mean_generate_seconds": 0.21023519367435092,
+    "median_generate_seconds": 0.21168182417750359,
+    "max_peak_allocated_mib": 5611.1513671875
+  }
+}

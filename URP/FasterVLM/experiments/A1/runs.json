@@ -1,0 +1,350 @@
+[
+  {
+    "case": "A1-FasterVLM-144-aokvqa",
+    "run": "seed1",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 144,
+    "strategy": "random",
+    "seed": 1
+  },
+  {
+    "case": "A1-FasterVLM-144-aokvqa",
+    "run": "seed2",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 144,
+    "strategy": "random",
+    "seed": 2
+  },
+  {
+    "case": "A1-FasterVLM-144-aokvqa",
+    "run": "seed3",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 144,
+    "strategy": "random",
+    "seed": 3
+  },
+  {
+    "case": "A1-FasterVLM-144-nocaps",
+    "run": "seed1",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 144,
+    "strategy": "random",
+    "seed": 1
+  },
+  {
+    "case": "A1-FasterVLM-144-nocaps",
+    "run": "seed2",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 144,
+    "strategy": "random",
+    "seed": 2
+  },
+  {
+    "case": "A1-FasterVLM-144-nocaps",
+    "run": "seed3",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 144,
+    "strategy": "random",
+    "seed": 3
+  },
+  {
+    "case": "A1-FasterVLM-144-pope",
+    "run": "seed1",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 144,
+    "strategy": "random",
+    "seed": 1,
+    "layer": 2,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "A1-FasterVLM-144-pope",
+    "run": "seed2",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 144,
+    "strategy": "random",
+    "seed": 2,
+    "layer": 2,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "A1-FasterVLM-144-pope",
+    "run": "seed3",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 144,
+    "strategy": "random",
+    "seed": 3,
+    "layer": 2,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "A1-FasterVLM-288-aokvqa",
+    "run": "seed1",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "random",
+    "seed": 1
+  },
+  {
+    "case": "A1-FasterVLM-288-aokvqa",
+    "run": "seed2",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "random",
+    "seed": 2
+  },
+  {
+    "case": "A1-FasterVLM-288-aokvqa",
+    "run": "seed3",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "random",
+    "seed": 3
+  },
+  {
+    "case": "A1-FasterVLM-288-nocaps",
+    "run": "seed1",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "random",
+    "seed": 1
+  },
+  {
+    "case": "A1-FasterVLM-288-nocaps",
+    "run": "seed2",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "random",
+    "seed": 2
+  },
+  {
+    "case": "A1-FasterVLM-288-nocaps",
+    "run": "seed3",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "random",
+    "seed": 3
+  },
+  {
+    "case": "A1-FasterVLM-288-pope",
+    "run": "seed1",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "random",
+    "seed": 1,
+    "layer": 2,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "A1-FasterVLM-288-pope",
+    "run": "seed2",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "random",
+    "seed": 2,
+    "layer": 2,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "A1-FasterVLM-288-pope",
+    "run": "seed3",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "random",
+    "seed": 3,
+    "layer": 2,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "A1-FasterVLM-29-aokvqa",
+    "run": "seed1",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 29,
+    "strategy": "random",
+    "seed": 1
+  },
+  {
+    "case": "A1-FasterVLM-29-aokvqa",
+    "run": "seed2",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 29,
+    "strategy": "random",
+    "seed": 2
+  },
+  {
+    "case": "A1-FasterVLM-29-aokvqa",
+    "run": "seed3",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 29,
+    "strategy": "random",
+    "seed": 3
+  },
+  {
+    "case": "A1-FasterVLM-29-nocaps",
+    "run": "seed1",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 29,
+    "strategy": "random",
+    "seed": 1
+  },
+  {
+    "case": "A1-FasterVLM-29-nocaps",
+    "run": "seed2",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 29,
+    "strategy": "random",
+    "seed": 2
+  },
+  {
+    "case": "A1-FasterVLM-29-nocaps",
+    "run": "seed3",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 29,
+    "strategy": "random",
+    "seed": 3
+  },
+  {
+    "case": "A1-FasterVLM-29-pope",
+    "run": "seed1",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 29,
+    "strategy": "random",
+    "seed": 1,
+    "layer": 2,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "A1-FasterVLM-29-pope",
+    "run": "seed2",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 29,
+    "strategy": "random",
+    "seed": 2,
+    "layer": 2,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "A1-FasterVLM-29-pope",
+    "run": "seed3",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 29,
+    "strategy": "random",
+    "seed": 3,
+    "layer": 2,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "A1-FasterVLM-58-aokvqa",
+    "run": "seed1",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 58,
+    "strategy": "random",
+    "seed": 1
+  },
+  {
+    "case": "A1-FasterVLM-58-aokvqa",
+    "run": "seed2",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 58,
+    "strategy": "random",
+    "seed": 2
+  },
+  {
+    "case": "A1-FasterVLM-58-aokvqa",
+    "run": "seed3",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 58,
+    "strategy": "random",
+    "seed": 3
+  },
+  {
+    "case": "A1-FasterVLM-58-nocaps",
+    "run": "seed1",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 58,
+    "strategy": "random",
+    "seed": 1
+  },
+  {
+    "case": "A1-FasterVLM-58-nocaps",
+    "run": "seed2",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 58,
+    "strategy": "random",
+    "seed": 2
+  },
+  {
+    "case": "A1-FasterVLM-58-nocaps",
+    "run": "seed3",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 58,
+    "strategy": "random",
+    "seed": 3
+  },
+  {
+    "case": "A1-FasterVLM-58-pope",
+    "run": "seed1",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 58,
+    "strategy": "random",
+    "seed": 1,
+    "layer": 2,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "A1-FasterVLM-58-pope",
+    "run": "seed2",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 58,
+    "strategy": "random",
+    "seed": 2,
+    "layer": 2,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "A1-FasterVLM-58-pope",
+    "run": "seed3",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 58,
+    "strategy": "random",
+    "seed": 3,
+    "layer": 2,
+    "important_ratio": 0.5
+  }
+]

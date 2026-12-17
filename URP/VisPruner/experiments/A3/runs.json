@@ -1,0 +1,64 @@
+[
+  {
+    "case": "A3-VisPruner-r0.25-288-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.25
+  },
+  {
+    "case": "A3-VisPruner-r0.25-288-nocaps",
+    "run": "round1",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.25
+  },
+  {
+    "case": "A3-VisPruner-r0.25-288-pope",
+    "run": "round1",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.25,
+    "layer": 2
+  },
+  {
+    "case": "A3-VisPruner-r0.75-288-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.75
+  },
+  {
+    "case": "A3-VisPruner-r0.75-288-nocaps",
+    "run": "round1",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.75
+  },
+  {
+    "case": "A3-VisPruner-r0.75-288-pope",
+    "run": "round1",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.75,
+    "layer": 2
+  }
+]

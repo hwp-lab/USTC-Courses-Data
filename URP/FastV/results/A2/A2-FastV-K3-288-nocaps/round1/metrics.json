@@ -1,0 +1,44 @@
+{
+  "configuration": {
+    "case": "A2-FastV-K3-288-nocaps",
+    "run": "round1",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "layer": 3
+  },
+  "score": {
+    "cider": 0.9870524246394706,
+    "cider_x100": 98.70524246394706
+  },
+  "timing": {
+    "mode": "fastv",
+    "fastv_inplace": true,
+    "seed": 45,
+    "sample_count": 1000,
+    "subset": "seed45_1000",
+    "prompt": "Describe the image in one sentence.",
+    "max_new_tokens": 64,
+    "load_4bit": true,
+    "use_cache": false,
+    "do_sample": false,
+    "output_attentions": true,
+    "return_dict_in_generate": false,
+    "image_token_start": 35,
+    "image_token_count": 576,
+    "fastv": {
+      "layer": 3,
+      "keep_tokens": 288
+    },
+    "warmup_samples": 5,
+    "measured_samples": 1000,
+    "timing_scope": "CUDA-synchronized model.generate, includes image encoder; excludes preprocessing, loading and tokenization",
+    "mean_seconds": 3.249715343451593,
+    "median_seconds": 3.119780954439193,
+    "min_seconds": 1.8581152600236237,
+    "max_seconds": 7.186404343228787,
+    "max_peak_allocated_mib": 5234.11083984375
+  }
+}

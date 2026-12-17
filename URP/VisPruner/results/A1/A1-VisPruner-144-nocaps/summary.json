@@ -1,0 +1,21 @@
+{
+  "experiment": "A1",
+  "method": "VisPruner",
+  "dataset": "nocaps",
+  "keep_tokens": 144,
+  "model": "LLaVA-1.5-7B",
+  "strategy": "random",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "run_id": "20261120_000654",
+  "rounds": 3,
+  "quality_metric": "CIDEr_x100",
+  "quality": 99.68902698043169,
+  "mean_seconds": 0.7923579011649514,
+  "median_seconds": 0.7715564218039314,
+  "max_peak_allocated_mib": 4699.5703125,
+  "aggregation": "Arithmetic mean of the three per-seed statistics"
+}

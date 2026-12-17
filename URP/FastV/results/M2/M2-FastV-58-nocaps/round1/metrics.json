@@ -1,0 +1,64 @@
+{
+  "configuration": {
+    "case": "M2-FastV-58-nocaps",
+    "run": "round1",
+    "dataset": "nocaps",
+    "model": "13b",
+    "keep": 58,
+    "strategy": "original",
+    "seed": null,
+    "layer": 2
+  },
+  "score": {
+    "cider": 0.9854756480475828,
+    "cider_x100": 98.54756480475828
+  },
+  "timing": {
+    "mode": "fastv",
+    "fastv_inplace": true,
+    "seed": 45,
+    "sample_count": 1000,
+    "subset": "smoke_test",
+    "prompt": "Describe the image in one sentence.",
+    "max_new_tokens": 64,
+    "load_4bit": true,
+    "use_cache": false,
+    "do_sample": false,
+    "output_attentions": true,
+    "return_dict_in_generate": false,
+    "image_token_start": 35,
+    "image_token_count": 576,
+    "fastv": {
+      "layer": 2,
+      "keep_tokens": 58
+    },
+    "warmup_samples": 5,
+    "measured_samples": 1000,
+    "timing_scope": "CUDA-synchronized model.generate, includes image encoder; excludes preprocessing, loading and tokenization",
+    "mean_seconds": 2.532544347186573,
+    "median_seconds": 2.489940251223743,
+    "min_seconds": 1.395855600014329,
+    "max_seconds": 5.039769785478711,
+    "max_peak_allocated_mib": 7998.544921875
+  },
+  "aggregate": {
+    "experiment": "M2",
+    "model": "LLaVA-1.5-13B",
+    "method": "FastV",
+    "dataset": "nocaps",
+    "keep_tokens": 58,
+    "strategy": "original",
+    "important_ratio": null,
+    "layer": 2,
+    "samples": 1000,
+    "warmup_samples": 5,
+    "quality_metric": "CIDEr_x100",
+    "quality": 98.54756480475828,
+    "mean_seconds": 2.532544347186573,
+    "median_seconds": 2.489940251223743,
+    "max_peak_allocated_mib": 7998.544921875,
+    "shared_gpu_allowed": true,
+    "performance_comparison": "Shared-GPU observations; quality is the primary comparison.",
+    "run_id": "20261126_154231"
+  }
+}

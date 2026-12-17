@@ -1,0 +1,21 @@
+{
+  "experiment": "A1",
+  "legacy_experiment": "A3",
+  "method": "VisPruner",
+  "dataset": "aokvqa",
+  "model": "LLaVA-1.5-7B",
+  "strategy": "random",
+  "kept_visual_tokens": 288,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "selection_position": "视觉编码后、LLM 前生成随机掩码，保留完整特征投影",
+  "means": {
+    "quality_x100": 74.55604075691411,
+    "mean_seconds": 0.18277048310536073,
+    "median_seconds": 0.18446972267702222,
+    "peak_allocated_mib": 5057.0556640625
+  }
+}

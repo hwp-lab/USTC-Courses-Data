@@ -1,0 +1,165 @@
+[
+  {
+    "case": "M1-Baseline-576-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 576,
+    "strategy": "baseline",
+    "seed": null
+  },
+  {
+    "case": "M1-Baseline-576-nocaps",
+    "run": "round1",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 576,
+    "strategy": "baseline",
+    "seed": null
+  },
+  {
+    "case": "M1-Baseline-576-pope",
+    "run": "round1",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 576,
+    "strategy": "baseline",
+    "seed": null,
+    "layer": 2,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "M1-FasterVLM-144-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 144,
+    "strategy": "original",
+    "seed": null
+  },
+  {
+    "case": "M1-FasterVLM-144-nocaps",
+    "run": "round1",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 144,
+    "strategy": "original",
+    "seed": null
+  },
+  {
+    "case": "M1-FasterVLM-144-pope",
+    "run": "round1",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 144,
+    "strategy": "original",
+    "seed": null,
+    "layer": 2,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "M1-FasterVLM-288-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null
+  },
+  {
+    "case": "M1-FasterVLM-288-aokvqa",
+    "run": "round2",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null
+  },
+  {
+    "case": "M1-FasterVLM-288-aokvqa",
+    "run": "round3",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null
+  },
+  {
+    "case": "M1-FasterVLM-288-nocaps",
+    "run": "round1",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null
+  },
+  {
+    "case": "M1-FasterVLM-288-pope",
+    "run": "round1",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "layer": 2,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "M1-FasterVLM-29-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 29,
+    "strategy": "original",
+    "seed": null
+  },
+  {
+    "case": "M1-FasterVLM-29-nocaps",
+    "run": "round1",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 29,
+    "strategy": "original",
+    "seed": null
+  },
+  {
+    "case": "M1-FasterVLM-29-pope",
+    "run": "round1",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 29,
+    "strategy": "original",
+    "seed": null,
+    "layer": 2,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "M1-FasterVLM-58-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 58,
+    "strategy": "original",
+    "seed": null
+  },
+  {
+    "case": "M1-FasterVLM-58-nocaps",
+    "run": "round1",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 58,
+    "strategy": "original",
+    "seed": null
+  },
+  {
+    "case": "M1-FasterVLM-58-pope",
+    "run": "round1",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 58,
+    "strategy": "original",
+    "seed": null,
+    "layer": 2,
+    "important_ratio": 0.5
+  }
+]

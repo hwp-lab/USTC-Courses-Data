@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/Theia-4869/FasterVLM.git",
+  "commit": "f5d5f12037e105a51865ecb4b28a73cd86eb4921",
+  "sha256": {
+    "llava/model/llava_arch.py": "d2570d49f30e4dafad447814f59a9209bd124061ee117f3125e212cd49885964",
+    "llava/model/multimodal_encoder/clip_encoder.py": "3cf9e66d7ef49299287443142d5a49311ae38276dd7a7db67af77aeada5434ba"
+  }
+}

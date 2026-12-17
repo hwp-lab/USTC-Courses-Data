@@ -1,0 +1,3 @@
+control	delta_random_f1	delta_popular_f1	delta_adversarial_f1	delta_random_fpr	delta_popular_fpr	delta_adversarial_fpr	delta_random_fnr	delta_popular_fnr	delta_adversarial_fnr	delta_mean_f1
+important_only_keep64	3.866212	3.211786	3.123919	0.212766	1.600000	1.800000	-5.533333	-5.533333	-5.533333	3.400639
+important_random_keep64	3.633703	2.743747	2.297681	0.260047	1.133333	1.622222	-5.244444	-4.600000	-4.288889	2.891711

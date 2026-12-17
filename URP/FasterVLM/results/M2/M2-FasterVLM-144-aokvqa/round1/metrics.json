@@ -1,0 +1,48 @@
+{
+  "configuration": {
+    "case": "M2-FasterVLM-144-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "13b",
+    "keep": 144,
+    "strategy": "original",
+    "seed": null
+  },
+  "aggregate": {
+    "experiment": "M2",
+    "model": "LLaVA-1.5-13B",
+    "method": "FasterVLM",
+    "dataset": "aokvqa",
+    "keep_tokens": 144,
+    "strategy": "original",
+    "important_ratio": null,
+    "layer": null,
+    "samples": 1145,
+    "warmup_samples": 5,
+    "quality_metric": "accuracy_percent",
+    "quality": 80.0,
+    "mean_seconds": 0.21074793318115728,
+    "median_seconds": 0.2096724072471261,
+    "max_peak_allocated_mib": 7949.62744140625,
+    "shared_gpu_allowed": true,
+    "performance_comparison": "Shared-GPU observations; quality is the primary comparison.",
+    "run_id": "20261126_154231"
+  },
+  "summary": {
+    "experiment": "M2",
+    "method": "FasterVLM",
+    "model": "LLaVA-1.5-13B",
+    "dataset": "A-OKVQA validation",
+    "samples": 1145,
+    "correct": 916,
+    "accuracy": 0.8,
+    "requested_visual_tokens": 144,
+    "vision_encoder_dtype": "torch.float16",
+    "reported_visual_tokens": [
+      "144"
+    ],
+    "mean_generate_seconds": 0.21074793318115728,
+    "median_generate_seconds": 0.2096724072471261,
+    "max_peak_allocated_mib": 7949.62744140625
+  }
+}

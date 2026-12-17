@@ -1,0 +1,37 @@
+# 数据、权重、复现输出
+/models/
+/datasets/
+/FastV/data/
+/hf_cache/
+/.runtime/
+/runs/
+*/experiments/results/
+**/.conda/
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+*.py[cod]
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.parquet
+*.arrow
+*.jsonl
+*.log
+*.tmp
+*.egg-info/
+*.env
+.env*
+.vscode/
+.DS_Store
+# prepare.sh 生成的第三方源码
+/FastV/src/LLaVA/
+/FastV/src/transformers/
+/FastV/src/FastV/
+/FasterVLM/llava/
+/VisPruner/llava/
+*.docx
+*.pptx
+*.pdf

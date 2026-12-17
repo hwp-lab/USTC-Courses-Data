@@ -1,0 +1,65 @@
+{
+  "configuration": {
+    "case": "M2-VisPruner-144-nocaps",
+    "run": "round1",
+    "dataset": "nocaps",
+    "model": "13b",
+    "keep": 144,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.5
+  },
+  "aggregate": {
+    "experiment": "M2",
+    "model": "LLaVA-1.5-13B",
+    "method": "VisPruner",
+    "dataset": "nocaps",
+    "keep_tokens": 144,
+    "strategy": "original",
+    "important_ratio": 0.5,
+    "layer": null,
+    "samples": 1000,
+    "warmup_samples": 5,
+    "quality_metric": "CIDEr_x100",
+    "quality": 102.77732765040429,
+    "mean_seconds": 0.842330704357475,
+    "median_seconds": 0.8285927851684391,
+    "max_peak_allocated_mib": 7962.60009765625,
+    "shared_gpu_allowed": true,
+    "performance_comparison": "Shared-GPU observations; quality is the primary comparison.",
+    "run_id": "20261126_154231"
+  },
+  "score": {
+    "cider": 1.0277732765040428,
+    "cider_x100": 102.77732765040429
+  },
+  "timing": {
+    "experiment": "A1",
+    "mode": "vispruner",
+    "seed": 45,
+    "sample_count": 1000,
+    "subset": "seed45_1000",
+    "prompt": "Describe the image in one sentence.",
+    "max_new_tokens": 64,
+    "load_4bit": true,
+    "use_cache": true,
+    "do_sample": false,
+    "output_attentions": false,
+    "return_dict_in_generate": false,
+    "image_token_start": 35,
+    "image_token_count": 576,
+    "vispruner": {
+      "keep_tokens": 144,
+      "important_ratio": 0.5
+    },
+    "torch_version": "2.1.2+cu121",
+    "warmup_samples": 5,
+    "measured_samples": 1000,
+    "timing_scope": "CUDA-synchronized model.generate, includes image encoder; excludes preprocessing, loading and tokenization",
+    "mean_seconds": 0.842330704357475,
+    "median_seconds": 0.8285927851684391,
+    "min_seconds": 0.5555862551555037,
+    "max_seconds": 1.5833625085651875,
+    "max_peak_allocated_mib": 7962.60009765625
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "configuration": {
+    "case": "M1-Baseline-576-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 576,
+    "strategy": "baseline",
+    "seed": null
+  },
+  "aggregate": {
+    "method": "FasterVLM",
+    "dataset": "aokvqa",
+    "model_size": "7b",
+    "samples": 1145,
+    "visual_tokens": 576,
+    "visual_pruning": false,
+    "warmup_samples": 5,
+    "quality_x100": 75.54585152838428,
+    "mean_seconds": 0.22886304023948104,
+    "median_seconds": 0.22899765195325017,
+    "peak_allocated_mib": 4886.1796875
+  },
+  "summary": {
+    "experiment": "M1",
+    "method": "FasterVLM",
+    "model": "LLaVA-1.5-7B",
+    "dataset": "A-OKVQA validation",
+    "samples": 1145,
+    "correct": 865,
+    "accuracy": 0.7554585152838428,
+    "requested_visual_tokens": 576,
+    "vision_encoder_dtype": "torch.float16",
+    "reported_visual_tokens": [
+      "576"
+    ],
+    "mean_generate_seconds": 0.22886304023948104,
+    "median_generate_seconds": 0.22899765195325017,
+    "max_peak_allocated_mib": 4886.1796875
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "experiment": "A1",
+  "method": "VisPruner",
+  "dataset": "aokvqa",
+  "keep_tokens": 29,
+  "model": "LLaVA-1.5-7B",
+  "strategy": "random",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "run_id": "20261120_000654",
+  "rounds": 3,
+  "quality_metric": "accuracy_percent",
+  "quality": 62.32896652110626,
+  "mean_seconds": 0.10071156714802941,
+  "median_seconds": 0.10620290568719308,
+  "max_peak_allocated_mib": 4699.5703125,
+  "aggregation": "Arithmetic mean of the three per-seed statistics"
+}

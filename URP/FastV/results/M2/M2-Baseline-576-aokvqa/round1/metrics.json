@@ -1,0 +1,25 @@
+{
+  "configuration": {
+    "case": "M2-Baseline-576-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "13b",
+    "keep": 576,
+    "strategy": "baseline",
+    "seed": null,
+    "layer": 2
+  },
+  "score": {
+    "acc": "0.8157205240174672"
+  },
+  "timing": {
+    "description": "同步测量 model.generate；包含该调用内部的图像编码和生成，不包含调用前的数据读取、预处理、分词及模型加载。",
+    "warmup_samples": 5,
+    "measured_samples": 1145,
+    "mean_seconds": 0.4175313312328506,
+    "median_seconds": 0.41806278796866536,
+    "min_seconds": 0.405458970926702,
+    "max_seconds": 0.4311744417063892,
+    "max_peak_allocated_mib": 10794.2041015625
+  }
+}

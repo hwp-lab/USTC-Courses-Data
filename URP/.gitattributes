@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+*.patch whitespace=-blank-at-eol,-space-before-tab
+*.tsv whitespace=-blank-at-eol

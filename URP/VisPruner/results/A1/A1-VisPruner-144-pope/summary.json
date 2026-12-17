@@ -1,0 +1,24 @@
+{
+  "experiment": "A1",
+  "method": "VisPruner",
+  "dataset": "pope",
+  "keep_tokens": 144,
+  "model": "LLaVA-1.5-7B",
+  "strategy": "random",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "run_id": "20261120_000654",
+  "rounds": 3,
+  "quality_metric": "mean_F1_x100",
+  "quality": 82.35823532038397,
+  "mean_seconds": 0.11576730007493191,
+  "median_seconds": 0.11575275240465999,
+  "max_peak_allocated_mib": 4699.5703125,
+  "random_f1": 83.77957987113237,
+  "popular_f1": 82.98451532107173,
+  "adversarial_f1": 80.31061076894781,
+  "aggregation": "Arithmetic mean of the three per-seed statistics"
+}

@@ -1,0 +1,58 @@
+{
+  "configuration": {
+    "case": "A1-FastV-58-aokvqa",
+    "run": "seed3",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 58,
+    "strategy": "random",
+    "seed": 3,
+    "layer": 2
+  },
+  "selection": {
+    "experiment": "A1",
+    "method": "FastV",
+    "dataset": "aokvqa",
+    "strategy": "random",
+    "seed": 3,
+    "retained_tokens": 58,
+    "candidate_tokens": 576,
+    "layer": 2,
+    "warmup_samples": 5,
+    "measured_samples": 1145,
+    "vision_encoder_dtype": "torch.float16",
+    "dataset_seed": null,
+    "use_cache": false,
+    "selection_calls": 1150,
+    "status": "complete",
+    "selection_note": "Original no-KV-cache behavior; selection may repeat during decoding."
+  },
+  "aggregate": {
+    "method": "FastV",
+    "dataset": "aokvqa",
+    "model": "LLaVA-1.5-7B",
+    "strategy": "random",
+    "keep_tokens": 58,
+    "seed": 3,
+    "samples": 1145,
+    "warmup_samples": 5,
+    "quality_metric": "accuracy_percent",
+    "quality": 65.41484716157206,
+    "mean_seconds": 0.11383920187602332,
+    "median_seconds": 0.11319187888875604,
+    "max_peak_allocated_mib": 4757.64306640625
+  },
+  "score": {
+    "acc": "0.6541484716157205"
+  },
+  "timing": {
+    "description": "同步测量 model.generate；包含该调用内部的图像编码和生成，不包含调用前的数据读取、预处理、分词及模型加载。",
+    "warmup_samples": 5,
+    "measured_samples": 1145,
+    "mean_seconds": 0.11383920187602332,
+    "median_seconds": 0.11319187888875604,
+    "min_seconds": 0.1093114661052823,
+    "max_seconds": 0.12744030822068453,
+    "max_peak_allocated_mib": 4757.64306640625
+  }
+}

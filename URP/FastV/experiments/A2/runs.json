@@ -1,0 +1,95 @@
+[
+  {
+    "case": "A2-FastV-K1-288-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "layer": 1
+  },
+  {
+    "case": "A2-FastV-K1-288-nocaps",
+    "run": "round1",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "layer": 1
+  },
+  {
+    "case": "A2-FastV-K1-288-pope",
+    "run": "round1",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "layer": 1,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "A2-FastV-K3-288-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "layer": 3
+  },
+  {
+    "case": "A2-FastV-K3-288-nocaps",
+    "run": "round1",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "layer": 3
+  },
+  {
+    "case": "A2-FastV-K3-288-pope",
+    "run": "round1",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "layer": 3,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "A2-FastV-K5-288-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "layer": 5
+  },
+  {
+    "case": "A2-FastV-K5-288-nocaps",
+    "run": "round1",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "layer": 5
+  },
+  {
+    "case": "A2-FastV-K5-288-pope",
+    "run": "round1",
+    "dataset": "pope",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "layer": 5,
+    "important_ratio": 0.5
+  }
+]

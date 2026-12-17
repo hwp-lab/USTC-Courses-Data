@@ -1,0 +1,24 @@
+{
+  "experiment": "A4",
+  "method": "VisPruner",
+  "dataset": "pope",
+  "model": "LLaVA-1.5-7B",
+  "strategy": "important-diversity",
+  "kept_visual_tokens": 58,
+  "source_batch": "pope_a4_llava7b_keep58_fp16_20261116_155201_2401352",
+  "means": {
+    "mean_seconds": 0.0939460268874959,
+    "median_seconds": 0.09395528770983219,
+    "max_peak_allocated_mib": 4699.5703125,
+    "random_f1": 81.14374034003092,
+    "random_fpr": 2.6950354609929077,
+    "random_fnr": 30.0,
+    "popular_f1": 80.73817762399077,
+    "popular_fpr": 3.4,
+    "popular_fnr": 30.0,
+    "adversarial_f1": 78.29977628635348,
+    "adversarial_fpr": 8.8,
+    "adversarial_fnr": 30.0,
+    "mean_f1": 80.06056475012505
+  }
+}

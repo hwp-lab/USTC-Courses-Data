@@ -1,0 +1,24 @@
+{
+  "experiment": "A4",
+  "method": "FastV",
+  "dataset": "pope",
+  "model": "LLaVA-1.5-7B",
+  "strategy": "attention",
+  "kept_visual_tokens": 64,
+  "source_batch": "pope_a4_llava7b_fp16_20261113_140712",
+  "means": {
+    "mean_seconds": 0.09627328165583843,
+    "median_seconds": 0.09488412862022717,
+    "max_peak_allocated_mib": 4580.17431640625,
+    "random_f1": 60.58360352014822,
+    "random_fpr": 0.3546099290780142,
+    "random_fnr": 56.4,
+    "popular_f1": 60.35994462390401,
+    "popular_fpr": 0.8666666666666667,
+    "popular_fnr": 56.4,
+    "adversarial_f1": 59.862700228832956,
+    "adversarial_fpr": 2.066666666666667,
+    "adversarial_fnr": 56.4,
+    "mean_f1": 60.268749457628395
+  }
+}

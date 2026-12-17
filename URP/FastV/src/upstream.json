@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/pkunlp-icler/FastV.git",
+  "commit": "d1659729b5bf1be225e99ee15783deeea80f63b1",
+  "sha256": {
+    "src/FastV/inference/eval/inference_aokvqa.py": "127045787f521e755cbd5d1eb3ce75290a252127407c1784a3c943a2c10be937",
+    "src/transformers/src/transformers/models/llama/modeling_llama.py": "b06cde51267b635100763d58f5f1b9b5933c769bd203936146d34ecd3c242b08"
+  }
+}

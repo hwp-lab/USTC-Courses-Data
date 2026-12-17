@@ -1,0 +1,41 @@
+{
+  "round1": {
+    "experiment": "M2",
+    "method": "FasterVLM",
+    "model": "LLaVA-1.5-13B",
+    "dataset": "A-OKVQA validation",
+    "samples": 1145,
+    "correct": 922,
+    "accuracy": 0.8052401746724891,
+    "requested_visual_tokens": 288,
+    "mean_generate_seconds": 0.3143171409994982,
+    "median_generate_seconds": 0.31784553872421384,
+    "max_peak_allocated_mib": 8730.56689453125
+  },
+  "round2": {
+    "experiment": "M2",
+    "method": "FasterVLM",
+    "model": "LLaVA-1.5-13B",
+    "dataset": "A-OKVQA validation",
+    "samples": 1145,
+    "correct": 922,
+    "accuracy": 0.8052401746724891,
+    "requested_visual_tokens": 288,
+    "mean_generate_seconds": 0.3141978037946219,
+    "median_generate_seconds": 0.31767282309010625,
+    "max_peak_allocated_mib": 8730.56689453125
+  },
+  "round3": {
+    "experiment": "M2",
+    "method": "FasterVLM",
+    "model": "LLaVA-1.5-13B",
+    "dataset": "A-OKVQA validation",
+    "samples": 1145,
+    "correct": 922,
+    "accuracy": 0.8052401746724891,
+    "requested_visual_tokens": 288,
+    "mean_generate_seconds": 0.3150100994558281,
+    "median_generate_seconds": 0.31819919729605317,
+    "max_peak_allocated_mib": 8730.56689453125
+  }
+}

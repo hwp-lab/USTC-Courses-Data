@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/Theia-4869/VisPruner.git",
+  "commit": "aefa01adc7c7ce6334e880c88225e90cede760d1",
+  "sha256": {
+    "llava/model/llava_arch.py": "5559d52a05fd77e39aa82cfe4e05835adea787604fdab8ad4588291bb6e843b2",
+    "llava/model/multimodal_encoder/clip_encoder.py": "b11b6f6b37e839be81e5de200fceb2dad2e8212e9ac9e4e9087d4f835a314268"
+  }
+}

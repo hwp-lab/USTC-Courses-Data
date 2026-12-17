@@ -1,0 +1,51 @@
+--- a/llava/model/llava_arch.py
++++ b/llava/model/llava_arch.py
+@@ -165,7 +165,23 @@
+         if vision_tower is None or images is None or input_ids.shape[1] == 1:
+             return input_ids, position_ids, attention_mask, past_key_values, None, labels
+ 
+-        if type(images) is list or images.ndim == 5:
++        if getattr(self, "disable_visual_pruning", False):
++            if isinstance(images, list) or images.ndim != 4 or images.shape[0] != 1:
++                raise ValueError("The unpruned LLaVA-1.5 baseline expects one padded image")
++            if vision_tower.dtype != torch.float16:
++                raise RuntimeError(f"Expected FP16 vision encoder, got {vision_tower.dtype}")
++            vision_output = vision_tower.vision_tower(
++                images.to(device=vision_tower.device, dtype=vision_tower.dtype),
++                output_hidden_states=True, output_attentions=False,
++            )
++            if vision_tower.select_feature != "patch":
++                raise ValueError("The LLaVA-1.5 baseline expects patch features")
++            image_features = vision_output.hidden_states[vision_tower.select_layer][:, 1:].to(images.dtype)
++            image_attns = None
++            if image_features.shape[1] != 576:
++                raise RuntimeError(f"Expected 576 visual patches, got {image_features.shape[1]}")
++            image_features = self.get_model().mm_projector(image_features)
++        elif type(images) is list or images.ndim == 5:
+             if type(images) is list:
+                 images = [x.unsqueeze(0) if x.ndim == 3 else x for x in images]
+             concat_images = torch.cat([image for image in images], dim=0)
+--- a/llava/model/multimodal_encoder/clip_encoder.py
++++ b/llava/model/multimodal_encoder/clip_encoder.py
+@@ -27,7 +27,9 @@
+             return
+ 
+         self.image_processor = CLIPImageProcessor.from_pretrained(self.vision_tower_name)
+-        self.vision_tower = CLIPVisionModel.from_pretrained(self.vision_tower_name, device_map=device_map)
++        self.vision_tower = CLIPVisionModel.from_pretrained(
++            self.vision_tower_name, device_map=device_map, torch_dtype=torch.float16
++        )
+         self.vision_tower.requires_grad_(False)
+ 
+         self.is_loaded = True
+@@ -123,7 +125,9 @@
+             return
+ 
+         self.image_processor = CLIPImageProcessor.from_pretrained(self.vision_tower_name)
+-        self.vision_tower = CLIPVisionModel.from_pretrained(self.vision_tower_name, device_map=device_map)
++        self.vision_tower = CLIPVisionModel.from_pretrained(
++            self.vision_tower_name, device_map=device_map, torch_dtype=torch.float16
++        )
+         self.vision_tower.requires_grad_(False)
+ 
+         self.image_processor.size['shortest_edge'] = self.s2_image_size

@@ -1,0 +1,45 @@
+{
+  "configuration": {
+    "case": "A3-VisPruner-r0.25-288-nocaps",
+    "run": "round1",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.25
+  },
+  "score": {
+    "cider": 0.9996047534340209,
+    "cider_x100": 99.9604753434021
+  },
+  "timing": {
+    "experiment": "A2",
+    "mode": "vispruner",
+    "seed": 45,
+    "sample_count": 1000,
+    "subset": "seed45_1000",
+    "prompt": "Describe the image in one sentence.",
+    "max_new_tokens": 64,
+    "load_4bit": true,
+    "use_cache": true,
+    "do_sample": false,
+    "output_attentions": false,
+    "return_dict_in_generate": false,
+    "image_token_start": 35,
+    "image_token_count": 576,
+    "vispruner": {
+      "keep_tokens": 288,
+      "important_ratio": 0.25
+    },
+    "torch_version": "2.1.2+cu121",
+    "warmup_samples": 5,
+    "measured_samples": 1000,
+    "timing_scope": "CUDA-synchronized model.generate, includes image encoder; excludes preprocessing, loading and tokenization",
+    "mean_seconds": 0.7976678222515621,
+    "median_seconds": 0.7752452087588608,
+    "min_seconds": 0.4555230657570064,
+    "max_seconds": 1.678748254198581,
+    "max_peak_allocated_mib": 4784.90771484375
+  }
+}

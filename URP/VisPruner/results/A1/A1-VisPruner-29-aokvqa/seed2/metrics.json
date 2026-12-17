@@ -1,0 +1,61 @@
+{
+  "configuration": {
+    "case": "A1-VisPruner-29-aokvqa",
+    "run": "seed2",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 29,
+    "strategy": "random",
+    "seed": 2,
+    "important_ratio": 0.5
+  },
+  "selection": {
+    "experiment": "A1",
+    "dataset": "aokvqa",
+    "selection_strategy": "uniform_random",
+    "selection_seed": 2,
+    "dataset_seed": null,
+    "visual_tokens": 576,
+    "retained_tokens": 29,
+    "warmup_samples": 5,
+    "measured_samples": 1145,
+    "selection_implementation": "random selection before projection, retaining the CLIP attention computation",
+    "status": "complete",
+    "selection_calls": 1150
+  },
+  "aggregate": {
+    "method": "VisPruner",
+    "dataset": "aokvqa",
+    "model": "LLaVA-1.5-7B",
+    "strategy": "random",
+    "keep_tokens": 29,
+    "seed": 2,
+    "samples": 1145,
+    "warmup_samples": 5,
+    "quality_metric": "accuracy_percent",
+    "quality": 62.44541484716157,
+    "mean_seconds": 0.10063070710179066,
+    "median_seconds": 0.1061002379283309,
+    "max_peak_allocated_mib": 4699.5703125
+  },
+  "summary": {
+    "experiment": "A1",
+    "method": "VisPruner",
+    "dataset": "A-OKVQA validation",
+    "samples": 1145,
+    "correct": 715,
+    "accuracy": 0.6244541484716157,
+    "requested_visual_tokens": 29,
+    "important_ratio": null,
+    "warmup_samples": 5,
+    "timing_scope": "synchronized model.generate including image encoding; excludes data loading, preprocessing, tokenization and model loading",
+    "reported_visual_tokens": [
+      "29"
+    ],
+    "mean_generate_seconds": 0.10063070710179066,
+    "median_generate_seconds": 0.1061002379283309,
+    "max_peak_allocated_mib": 4699.5703125,
+    "selection_strategy": "uniform_random",
+    "selection_seed": 2
+  }
+}

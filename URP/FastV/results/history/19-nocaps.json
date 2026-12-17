@@ -1,0 +1,26 @@
+{
+  "baseline.json": {
+    "mode": "baseline",
+    "load_4bit": true,
+    "use_cache": false,
+    "do_sample": false,
+    "split": "validation",
+    "sample_count": 4500,
+    "prompt": "Describe the image in one sentence.",
+    "max_new_tokens": 64,
+    "cider": 0.9597857661392769,
+    "cider_x100": 95.97857661392769
+  },
+  "fastv.json": {
+    "mode": "fastv_mask",
+    "load_4bit": true,
+    "use_cache": false,
+    "do_sample": false,
+    "split": "validation",
+    "sample_count": 4500,
+    "prompt": "Describe the image in one sentence.",
+    "max_new_tokens": 64,
+    "cider": 0.9547590927432352,
+    "cider_x100": 95.47590927432353
+  }
+}

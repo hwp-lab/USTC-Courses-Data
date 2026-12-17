@@ -1,0 +1,21 @@
+{
+  "experiment": "A1",
+  "method": "FastV",
+  "dataset": "aokvqa",
+  "keep_tokens": 144,
+  "model": "LLaVA-1.5-7B",
+  "strategy": "random",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "run_id": "20261120_000654",
+  "rounds": 3,
+  "quality_metric": "accuracy_percent",
+  "quality": 71.61572052401748,
+  "mean_seconds": 0.1309245589873828,
+  "median_seconds": 0.1300379221017162,
+  "max_peak_allocated_mib": 4908.37548828125,
+  "aggregation": "Arithmetic mean of the three per-seed statistics"
+}

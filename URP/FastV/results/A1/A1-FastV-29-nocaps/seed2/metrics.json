@@ -1,0 +1,77 @@
+{
+  "configuration": {
+    "case": "A1-FastV-29-nocaps",
+    "run": "seed2",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 29,
+    "strategy": "random",
+    "seed": 2,
+    "layer": 2
+  },
+  "selection": {
+    "experiment": "A1",
+    "method": "FastV",
+    "dataset": "nocaps",
+    "strategy": "random",
+    "seed": 2,
+    "retained_tokens": 29,
+    "candidate_tokens": 576,
+    "layer": 2,
+    "warmup_samples": 5,
+    "measured_samples": 1000,
+    "vision_encoder_dtype": "torch.float16",
+    "dataset_seed": 45,
+    "use_cache": false,
+    "selection_calls": 18595,
+    "status": "complete",
+    "selection_note": "Original no-KV-cache behavior; selection may repeat during decoding."
+  },
+  "aggregate": {
+    "method": "FastV",
+    "dataset": "nocaps",
+    "model": "LLaVA-1.5-7B",
+    "strategy": "random",
+    "keep_tokens": 29,
+    "seed": 2,
+    "samples": 1000,
+    "warmup_samples": 5,
+    "quality_metric": "CIDEr_x100",
+    "quality": 70.74168020085858,
+    "mean_seconds": 1.7160069663375617,
+    "median_seconds": 1.6669265341479331,
+    "max_peak_allocated_mib": 4676.2978515625
+  },
+  "score": {
+    "cider": 0.7074168020085858,
+    "cider_x100": 70.74168020085858
+  },
+  "timing": {
+    "mode": "fastv",
+    "fastv_inplace": true,
+    "seed": 45,
+    "sample_count": 1000,
+    "subset": "smoke_test",
+    "prompt": "Describe the image in one sentence.",
+    "max_new_tokens": 64,
+    "load_4bit": true,
+    "use_cache": false,
+    "do_sample": false,
+    "output_attentions": true,
+    "return_dict_in_generate": false,
+    "image_token_start": 35,
+    "image_token_count": 576,
+    "fastv": {
+      "layer": 2,
+      "keep_tokens": 29
+    },
+    "warmup_samples": 5,
+    "measured_samples": 1000,
+    "timing_scope": "CUDA-synchronized model.generate, includes image encoder; excludes preprocessing, loading and tokenization",
+    "mean_seconds": 1.7160069663375617,
+    "median_seconds": 1.6669265341479331,
+    "min_seconds": 1.0169823337346315,
+    "max_seconds": 3.3707397249527276,
+    "max_peak_allocated_mib": 4676.2978515625
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "experiment": "A1",
+  "method": "FastV",
+  "dataset": "pope",
+  "keep_tokens": 144,
+  "model": "LLaVA-1.5-7B",
+  "strategy": "random",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "run_id": "20261120_000654",
+  "rounds": 3,
+  "quality_metric": "mean_F1_x100",
+  "quality": 79.93275035262249,
+  "mean_seconds": 0.12471763671522496,
+  "median_seconds": 0.12475490771854918,
+  "max_peak_allocated_mib": 4634.37451171875,
+  "random_f1": 81.14935679382538,
+  "popular_f1": 80.18448494807784,
+  "adversarial_f1": 78.46440931596429,
+  "aggregation": "Arithmetic mean of the three per-seed statistics"
+}

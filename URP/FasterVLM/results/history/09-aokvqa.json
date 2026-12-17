@@ -1,0 +1,16 @@
+{
+  "experiment": "M1",
+  "method": "FasterVLM",
+  "model": "LLaVA-1.5-7B",
+  "dataset": "A-OKVQA validation",
+  "samples": 1145,
+  "correct": 805,
+  "accuracy": 0.7030567685589519,
+  "requested_visual_tokens": 29,
+  "reported_visual_tokens": [
+    "29"
+  ],
+  "mean_generate_seconds": 0.12417339901256834,
+  "median_generate_seconds": 0.1292460858821869,
+  "max_peak_allocated_mib": 5531.66259765625
+}

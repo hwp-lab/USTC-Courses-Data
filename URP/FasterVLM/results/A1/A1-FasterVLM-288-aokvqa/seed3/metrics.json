@@ -1,0 +1,42 @@
+{
+  "configuration": {
+    "case": "A1-FasterVLM-288-aokvqa",
+    "run": "seed3",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "random",
+    "seed": 3
+  },
+  "selection": {
+    "calls": 1150,
+    "experiment": "A3",
+    "strategy": "random",
+    "task": "aokvqa",
+    "seed": 3,
+    "retain_tokens": 288,
+    "candidate_tokens": 576,
+    "warmup_samples": 5,
+    "measured_samples": 1145,
+    "selection_sha256": "55952d422b90e53f6f8cd18537ae0e6b4373088a0cbd3b774b5f550c54f2e6d9",
+    "rng": "torch.Generator CPU; randperm without replacement",
+    "selection_position": "after vision encoder, before LLM"
+  },
+  "summary": {
+    "experiment": "M1",
+    "method": "FasterVLM",
+    "model": "LLaVA-1.5-7B",
+    "dataset": "A-OKVQA validation",
+    "samples": 1145,
+    "correct": 852,
+    "accuracy": 0.7441048034934498,
+    "requested_visual_tokens": 288,
+    "vision_encoder_dtype": "torch.float16",
+    "reported_visual_tokens": [
+      "288"
+    ],
+    "mean_generate_seconds": 0.1774095492929578,
+    "median_generate_seconds": 0.1792285148985684,
+    "max_peak_allocated_mib": 4718.85302734375
+  }
+}

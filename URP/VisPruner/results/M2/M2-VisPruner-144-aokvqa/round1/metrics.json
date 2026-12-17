@@ -1,0 +1,50 @@
+{
+  "configuration": {
+    "case": "M2-VisPruner-144-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "13b",
+    "keep": 144,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.5
+  },
+  "aggregate": {
+    "experiment": "M2",
+    "model": "LLaVA-1.5-13B",
+    "method": "VisPruner",
+    "dataset": "aokvqa",
+    "keep_tokens": 144,
+    "strategy": "original",
+    "important_ratio": 0.5,
+    "layer": null,
+    "samples": 1145,
+    "warmup_samples": 5,
+    "quality_metric": "accuracy_percent",
+    "quality": 80.17467248908297,
+    "mean_seconds": 0.22627980164353895,
+    "median_seconds": 0.22577330749481916,
+    "max_peak_allocated_mib": 8172.3427734375,
+    "shared_gpu_allowed": true,
+    "performance_comparison": "Shared-GPU observations; quality is the primary comparison.",
+    "run_id": "20261126_154231"
+  },
+  "summary": {
+    "experiment": "M2",
+    "method": "VisPruner",
+    "dataset": "A-OKVQA validation",
+    "samples": 1145,
+    "correct": 918,
+    "accuracy": 0.8017467248908297,
+    "requested_visual_tokens": 144,
+    "important_ratio": 0.5,
+    "warmup_samples": 5,
+    "timing_scope": "synchronized model.generate including image encoding; excludes data loading, preprocessing, tokenization and model loading",
+    "reported_visual_tokens": [
+      "144"
+    ],
+    "mean_generate_seconds": 0.22627980164353895,
+    "median_generate_seconds": 0.22577330749481916,
+    "max_peak_allocated_mib": 8172.3427734375
+  }
+}

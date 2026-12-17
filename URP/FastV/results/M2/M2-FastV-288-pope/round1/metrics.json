@@ -1,0 +1,100 @@
+{
+  "configuration": {
+    "case": "M2-FastV-288-pope",
+    "run": "round1",
+    "dataset": "pope",
+    "model": "13b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "layer": 2,
+    "important_ratio": 0.5
+  },
+  "summary": {
+    "method": "fastv",
+    "model_size": "13b",
+    "vision_encoder_dtype": "torch.float16",
+    "quantization": {
+      "load_in_4bit": true,
+      "bnb_4bit_compute_dtype": "float16",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_quant_type": "nf4"
+    },
+    "manifest_sha256": "1d3b41f0dced74b4f361c659787ef673497cfac54a6be7bde00eb405bab03c70",
+    "template": "vicuna_v1",
+    "image_aspect_ratio": "pad",
+    "max_new_tokens": 1,
+    "do_sample": false,
+    "num_beams": 1,
+    "batch_size": 1,
+    "attention_class": "LlamaAttention",
+    "torch": "2.0.1+cu117",
+    "cuda": "11.7",
+    "transformers": "4.31.0",
+    "bitsandbytes": "0.41.0",
+    "case": {
+      "keep": 288,
+      "layer": 2,
+      "important_ratio": 0.5,
+      "strategy": "original",
+      "seed": null
+    },
+    "samples": 8910,
+    "warmup_samples": 5,
+    "kept_visual_tokens": 288,
+    "use_cache": false,
+    "mean_seconds": 0.2728717985529532,
+    "median_seconds": 0.27366131357848644,
+    "max_peak_allocated_mib": 8172.8037109375,
+    "quality": {
+      "splits": {
+        "random": {
+          "samples": 2910,
+          "tp": 1140,
+          "fp": 24,
+          "tn": 1386,
+          "fn": 360,
+          "f1_x100": 85.58558558558559,
+          "accuracy": 0.8680412371134021,
+          "strict_accuracy": 0.8680412371134021,
+          "precision": 0.979381443298969,
+          "recall": 0.76,
+          "yes_ratio": 0.4,
+          "invalid_answers": 0
+        },
+        "popular": {
+          "samples": 3000,
+          "tp": 1140,
+          "fp": 34,
+          "tn": 1466,
+          "fn": 360,
+          "f1_x100": 85.26551982049364,
+          "accuracy": 0.8686666666666667,
+          "strict_accuracy": 0.8686666666666667,
+          "precision": 0.9710391822827938,
+          "recall": 0.76,
+          "yes_ratio": 0.3913333333333333,
+          "invalid_answers": 0
+        },
+        "adversarial": {
+          "samples": 3000,
+          "tp": 1140,
+          "fp": 94,
+          "tn": 1406,
+          "fn": 360,
+          "f1_x100": 83.39429407461594,
+          "accuracy": 0.8486666666666667,
+          "strict_accuracy": 0.8486666666666667,
+          "precision": 0.9238249594813615,
+          "recall": 0.76,
+          "yes_ratio": 0.41133333333333333,
+          "invalid_answers": 0
+        }
+      },
+      "mean_f1_x100": 84.74846649356506,
+      "invalid_answers": 0
+    },
+    "selection": null,
+    "timing_scope": "CUDA-synchronized model.generate, including vision encoding and pruning"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "configuration": {
+    "case": "M1-FastV-288-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "layer": 2
+  },
+  "score": {
+    "acc": "0.7650655021834061"
+  },
+  "timing": {
+    "description": "同步测量 model.generate；包含该调用内部的图像编码和生成，不包含调用前的数据读取、预处理、分词及模型加载。",
+    "warmup_samples": 5,
+    "measured_samples": 1145,
+    "mean_seconds": 0.18803402828296656,
+    "median_seconds": 0.18944100104272366,
+    "min_seconds": 0.15480321971699595,
+    "max_seconds": 0.20434529427438974,
+    "max_peak_allocated_mib": 5286.35400390625
+  }
+}

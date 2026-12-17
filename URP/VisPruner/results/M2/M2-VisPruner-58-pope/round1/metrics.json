@@ -1,0 +1,123 @@
+{
+  "configuration": {
+    "case": "M2-VisPruner-58-pope",
+    "run": "round1",
+    "dataset": "pope",
+    "model": "13b",
+    "keep": 58,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.5,
+    "layer": 2
+  },
+  "aggregate": {
+    "experiment": "M2",
+    "model": "LLaVA-1.5-13B",
+    "method": "VisPruner",
+    "dataset": "pope",
+    "keep_tokens": 58,
+    "strategy": "original",
+    "important_ratio": 0.5,
+    "layer": null,
+    "samples": 8910,
+    "warmup_samples": 5,
+    "quality_metric": "mean_F1_x100",
+    "quality": 77.63960826238636,
+    "mean_seconds": 0.15613668335133413,
+    "median_seconds": 0.15631657280027866,
+    "max_peak_allocated_mib": 7881.05712890625,
+    "shared_gpu_allowed": true,
+    "performance_comparison": "Shared-GPU observations; quality is the primary comparison.",
+    "random_f1": 78.25390468562274,
+    "popular_f1": 78.09752198241407,
+    "adversarial_f1": 76.56739811912226,
+    "run_id": "20261126_154231"
+  },
+  "summary": {
+    "method": "vispruner",
+    "model_size": "13b",
+    "vision_encoder_dtype": "torch.float16",
+    "quantization": {
+      "load_in_4bit": true,
+      "bnb_4bit_compute_dtype": "float16",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_quant_type": "nf4"
+    },
+    "manifest_sha256": "1d3b41f0dced74b4f361c659787ef673497cfac54a6be7bde00eb405bab03c70",
+    "template": "vicuna_v1",
+    "image_aspect_ratio": "pad",
+    "max_new_tokens": 1,
+    "do_sample": false,
+    "num_beams": 1,
+    "batch_size": 1,
+    "attention_class": "LlamaSdpaAttention",
+    "torch": "2.1.2+cu121",
+    "cuda": "12.1",
+    "transformers": "4.37.2",
+    "bitsandbytes": "0.45.5",
+    "case": {
+      "keep": 58,
+      "layer": 2,
+      "important_ratio": 0.5,
+      "strategy": "original",
+      "seed": null
+    },
+    "samples": 8910,
+    "warmup_samples": 5,
+    "kept_visual_tokens": 58,
+    "use_cache": true,
+    "mean_seconds": 0.15613668335133413,
+    "median_seconds": 0.15631657280027866,
+    "max_peak_allocated_mib": 7881.05712890625,
+    "quality": {
+      "splits": {
+        "random": {
+          "samples": 2910,
+          "tp": 977,
+          "fp": 20,
+          "tn": 1390,
+          "fn": 523,
+          "f1_x100": 78.25390468562274,
+          "accuracy": 0.8134020618556701,
+          "strict_accuracy": 0.8134020618556701,
+          "precision": 0.9799398194583752,
+          "recall": 0.6513333333333333,
+          "yes_ratio": 0.34261168384879725,
+          "invalid_answers": 0
+        },
+        "popular": {
+          "samples": 3000,
+          "tp": 977,
+          "fp": 25,
+          "tn": 1475,
+          "fn": 523,
+          "f1_x100": 78.09752198241407,
+          "accuracy": 0.8173333333333334,
+          "strict_accuracy": 0.8173333333333334,
+          "precision": 0.9750499001996008,
+          "recall": 0.6513333333333333,
+          "yes_ratio": 0.334,
+          "invalid_answers": 0
+        },
+        "adversarial": {
+          "samples": 3000,
+          "tp": 977,
+          "fp": 75,
+          "tn": 1425,
+          "fn": 523,
+          "f1_x100": 76.56739811912226,
+          "accuracy": 0.8006666666666666,
+          "strict_accuracy": 0.8006666666666666,
+          "precision": 0.9287072243346007,
+          "recall": 0.6513333333333333,
+          "yes_ratio": 0.3506666666666667,
+          "invalid_answers": 0
+        }
+      },
+      "mean_f1_x100": 77.63960826238636,
+      "invalid_answers": 0
+    },
+    "selection": null,
+    "timing_scope": "CUDA-synchronized model.generate, including vision encoding and pruning"
+  }
+}

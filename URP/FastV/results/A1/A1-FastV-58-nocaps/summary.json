@@ -1,0 +1,21 @@
+{
+  "experiment": "A1",
+  "method": "FastV",
+  "dataset": "nocaps",
+  "keep_tokens": 58,
+  "model": "LLaVA-1.5-7B",
+  "strategy": "random",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "run_id": "20261120_000654",
+  "rounds": 3,
+  "quality_metric": "CIDEr_x100",
+  "quality": 85.3487660466804,
+  "mean_seconds": 1.735130383057675,
+  "median_seconds": 1.6819811648068328,
+  "max_peak_allocated_mib": 4710.7470703125,
+  "aggregation": "Arithmetic mean of the three per-seed statistics"
+}

@@ -1,0 +1,72 @@
+{
+  "configuration": {
+    "case": "A1-FasterVLM-144-nocaps",
+    "run": "seed2",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 144,
+    "strategy": "random",
+    "seed": 2
+  },
+  "selection": {
+    "calls": 1005,
+    "experiment": "A1",
+    "strategy": "random",
+    "task": "nocaps",
+    "seed": 2,
+    "retain_tokens": 144,
+    "candidate_tokens": 576,
+    "warmup_samples": 5,
+    "measured_samples": 1000,
+    "selection_sha256": "3191ddac0073d46d00cee0d77ffb118c4124b0bcecd1aaa2c716dbb21040255f",
+    "rng": "torch.Generator CPU; randperm without replacement",
+    "selection_position": "after vision encoder, before LLM"
+  },
+  "aggregate": {
+    "method": "FasterVLM",
+    "dataset": "nocaps",
+    "model": "LLaVA-1.5-7B",
+    "strategy": "random",
+    "keep_tokens": 144,
+    "seed": 2,
+    "samples": 1000,
+    "warmup_samples": 5,
+    "quality_metric": "CIDEr_x100",
+    "quality": 100.76514899537715,
+    "mean_seconds": 0.6991501222131774,
+    "median_seconds": 0.681769106304273,
+    "max_peak_allocated_mib": 4699.56982421875
+  },
+  "summary": {
+    "experiment": "A1",
+    "method": "FasterVLM",
+    "dataset": "NoCaps validation",
+    "seed": 45,
+    "sample_count": 1000,
+    "prompt": "Describe the image in one sentence.",
+    "vision_encoder_dtype": "torch.float16",
+    "load_4bit": true,
+    "use_cache": true,
+    "do_sample": false,
+    "max_new_tokens": 64,
+    "warmup_samples": 5,
+    "image_token_start": 35,
+    "image_token_count": 576,
+    "kept_visual_tokens": 144,
+    "llm_attention_class": "LlamaSdpaAttention",
+    "versions": {
+      "torch": "2.1.2",
+      "transformers": "4.37.2",
+      "bitsandbytes": "0.45.5"
+    },
+    "mean_seconds": 0.6991501222131774,
+    "median_seconds": 0.681769106304273,
+    "max_peak_allocated_mib": 4699.56982421875,
+    "mean_generated_tokens": 18.587,
+    "timing_scope": "CUDA-synchronized generation including image encoding and pruning; excludes loading, preprocessing, tokenization and CIDEr",
+    "cider": 1.0076514899537714,
+    "cider_x100": 100.76514899537715,
+    "selection_strategy": "uniform_random",
+    "selection_seed": 2
+  }
+}

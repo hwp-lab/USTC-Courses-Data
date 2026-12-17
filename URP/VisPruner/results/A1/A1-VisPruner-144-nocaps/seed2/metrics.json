@@ -1,0 +1,76 @@
+{
+  "configuration": {
+    "case": "A1-VisPruner-144-nocaps",
+    "run": "seed2",
+    "dataset": "nocaps",
+    "model": "7b",
+    "keep": 144,
+    "strategy": "random",
+    "seed": 2,
+    "important_ratio": 0.5
+  },
+  "selection": {
+    "experiment": "A1",
+    "dataset": "nocaps",
+    "selection_strategy": "uniform_random",
+    "selection_seed": 2,
+    "dataset_seed": 45,
+    "visual_tokens": 576,
+    "retained_tokens": 144,
+    "warmup_samples": 5,
+    "measured_samples": 1000,
+    "selection_implementation": "random selection before projection, retaining the CLIP attention computation",
+    "status": "complete",
+    "selection_calls": 1005
+  },
+  "aggregate": {
+    "method": "VisPruner",
+    "dataset": "nocaps",
+    "model": "LLaVA-1.5-7B",
+    "strategy": "random",
+    "keep_tokens": 144,
+    "seed": 2,
+    "samples": 1000,
+    "warmup_samples": 5,
+    "quality_metric": "CIDEr_x100",
+    "quality": 100.76514899537715,
+    "mean_seconds": 0.7900079713901504,
+    "median_seconds": 0.7745333279017359,
+    "max_peak_allocated_mib": 4699.5703125
+  },
+  "score": {
+    "cider": 1.0076514899537714,
+    "cider_x100": 100.76514899537715
+  },
+  "timing": {
+    "experiment": "A1",
+    "mode": "vispruner",
+    "seed": 45,
+    "sample_count": 1000,
+    "subset": "seed45_1000",
+    "prompt": "Describe the image in one sentence.",
+    "max_new_tokens": 64,
+    "load_4bit": true,
+    "use_cache": true,
+    "do_sample": false,
+    "output_attentions": false,
+    "return_dict_in_generate": false,
+    "image_token_start": 35,
+    "image_token_count": 576,
+    "vispruner": {
+      "keep_tokens": 144,
+      "important_ratio": null
+    },
+    "torch_version": "2.1.2+cu121",
+    "warmup_samples": 5,
+    "measured_samples": 1000,
+    "timing_scope": "CUDA-synchronized model.generate, includes image encoder; excludes preprocessing, loading and tokenization",
+    "mean_seconds": 0.7900079713901504,
+    "median_seconds": 0.7745333279017359,
+    "min_seconds": 0.421783649828285,
+    "max_seconds": 1.4826945001259446,
+    "max_peak_allocated_mib": 4699.5703125,
+    "selection_strategy": "uniform_random",
+    "selection_seed": 2
+  }
+}

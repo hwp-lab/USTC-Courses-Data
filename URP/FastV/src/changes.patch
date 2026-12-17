@@ -1,0 +1,593 @@
+--- a/src/FastV/inference/eval/inference_aokvqa.py
++++ b/src/FastV/inference/eval/inference_aokvqa.py
+@@ -1,6 +1,4 @@
+-# %%
+ import os
+-# %%
+ import argparse
+ import torch
+ 
+@@ -21,12 +19,13 @@
+ from transformers import TextStreamer
+ 
+ import os
+-from datasets import load_from_disk
++from datasets import load_from_disk #读取已经下载到本地的数据集
+ import torch
+ import json
+ from tqdm import tqdm
+ 
+-import re	
++import re
++#缩写对照表+单词数字转换+冠词
+ contractions = {"aint": "ain't", "arent": "aren't", "cant": "can't", "couldve": "could've", "couldnt": "couldn't", \
+                         "couldn'tve": "couldn't've", "couldnt've": "couldn't've", "didnt": "didn't", "doesnt": "doesn't", "dont": "don't", "hadnt": "hadn't", \
+                         "hadnt've": "hadn't've", "hadn'tve": "hadn't've", "hasnt": "hasn't", "havent": "haven't", "hed": "he'd", "hed've": "he'd've", \
+@@ -111,7 +110,6 @@
+ 
+ 
+ 
+-# %%
+ def load_image(image_file):
+     if image_file.startswith('http://') or image_file.startswith('https://'):
+         response = requests.get(image_file)
+@@ -123,9 +121,8 @@
+ 
+ 
+ 
+-# %%
+ # generate test aokvqa dataset
+-    
++
+ 
+ # TEMPLATE = """
+ # Analyse the image and choose the best answer for the following question:
+@@ -140,7 +137,7 @@
+ Options: {options}
+ Just output the letter of the correct answer."""
+ 
+-
++#把选项列表变成带有 (A)、`(B)` 等标记的文本
+ def format_choices(choices):
+     # example: ['Phoenix', 'Baton Rouge', 'Honolulu', 'Cheyenne'] -> "(A) Phoenix. (B) Baton Rouge. (C) Honolulu. (D) Cheyenne."
+     return " ".join([f"({chr(ord('A') + i)}) {choice}" for i, choice in enumerate(choices)])
+@@ -149,12 +146,12 @@
+     # example: choices: ['Phoenix', 'Baton Rouge', 'Honolulu', 'Cheyenne'] , anwser_index:0 -> "(A) Phoenix"
+     return f"{chr(ord('A') + anwser_index)}"
+ 
++#加载数据集
+ dataset = load_from_disk("./data/aokvqa/validation")
+-
+ valid_images = dataset["image"]
+ valid_questions = dataset["question"]
+ valid_choices = dataset["choices"]
+-valid_anwser = dataset["correct_choice_idx"]
++valid_anwser = dataset["correct_choice_idx"]    #正确选项编号
+ 
+ valid_anwser_options = [format_anwser(valid_choices[i],valid_anwser[i]) for i in range(len(valid_choices))]
+ valid_prompt = [TEMPLATE.format(question=question, options=format_choices(choice)) for question, choice in zip(valid_questions, valid_choices)]
+@@ -164,23 +161,20 @@
+ 
+ 
+ if __name__=="__main__":
+-    parser = argparse.ArgumentParser()
+-
++    parser = argparse.ArgumentParser()  #命令行参数读取
+     parser.add_argument('--model-path', type=str, required=True, default=None)
+     parser.add_argument('--use-fast-v', default=False, action='store_true', help='whether to use fast-v')
+     parser.add_argument('--fast-v-inplace', default=False, action='store_true', help='whether to use fast-v inplace version to check real latency, no supported kv cache yet')
+-    parser.add_argument('--fast-v-sys-length', type=int, required=False, help='the length of system prompt')
+-    parser.add_argument('--fast-v-image-token-length', type=int, required=False, help='the length of image token')
+-    parser.add_argument('--fast-v-attention-rank', type=int, required=False, help='the rank of attention matrix')
++    parser.add_argument('--fast-v-sys-length', type=int, required=False, help='the length of system prompt')    #image token 之前的文本 token 数
++    parser.add_argument('--fast-v-image-token-length', type=int, required=False, help='the length of image token')  #image token 数
++    parser.add_argument('--fast-v-attention-rank', type=int, required=False, help='the rank of attention matrix')   #保留多少image token
+     parser.add_argument('--fast-v-agg-layer', type=int, required=False, help='the layer of attention matrix')
+-    # output path
+     parser.add_argument('--output-path', type=str, required=True, help='the path to save the output json file')
+ 
+     pargs = parser.parse_args()
+ 
+     print(pargs)
+ 
+-        # %%
+     class InferenceArgs:
+         model_path = pargs.model_path
+         model_base = None
+@@ -190,27 +184,24 @@
+         temperature = 0.2
+         max_new_tokens = 512
+         load_8bit = False
+-        load_4bit = True
++        load_4bit = True    #每个模型权重量化到4bit
+         debug = False
+-        image_aspect_ratio = 'pad'
++        image_aspect_ratio = 'pad'  #图片按补边方式适配模型输入
+         pca_prompt_data = ''
+         pca_img_dir = ''
+         output_path = ''
+ 
+-
+-    # %%
+     args = InferenceArgs()
+ 
+-    # %%
+-    disable_torch_init()
+-
++    #加载模型
++    disable_torch_init()    #加载权重前，不用给模型加载权重随机初始值
+     model_name = get_model_name_from_path(args.model_path)
+     tokenizer, model, image_processor, context_len = load_pretrained_model(args.model_path, args.model_base, model_name, args.load_8bit, args.load_4bit, device=args.device)
+ 
+     if 'llama-2' in model_name.lower():
+         conv_mode = "llava_llama_2"
+     elif "v1" in model_name.lower():
+-        conv_mode = "llava_v1"
++        conv_mode = "llava_v1"  #eg:llava-v1.5-13b
+     elif "mpt" in model_name.lower():
+         conv_mode = "mpt"
+     else:
+@@ -221,8 +212,7 @@
+     else:
+         args.conv_mode = conv_mode
+ 
+-    
+-    # set model fastv config
++    #把FastV参数写入模型配置
+     if pargs.use_fast_v == True:
+         model.config.use_fast_v = True
+         model.config.fast_v_inplace = pargs.fast_v_inplace
+@@ -232,19 +222,14 @@
+         model.config.fast_v_agg_layer = pargs.fast_v_agg_layer
+     else:
+         model.config.use_fast_v = False
+-
+-    model.model.reset_fastv()
+-
+-    
+-
+-
+-    # %%
++    model.model.reset_fastv()   #写进 model.config 的 FastV 参数同步到模型内部；model-完整LLaVA模型；model.model-处理文字token的Llama主体
++
+     def inference(prompts,images):
+         outputs = []
+         for prompt,image in tqdm(zip(prompts,images),total=len(prompts)):
+-            image = image.convert('RGB')
++            image = image.convert('RGB')    #把图片转换成统一的颜色格式
+             image_tensor = process_images([image], image_processor, args)
+-            conv = conv_templates[args.conv_mode].copy()
++            conv = conv_templates[args.conv_mode].copy()    #组合图片标记、问题和模型的对话格式
+             if type(image_tensor) is list:
+                 image_tensor = [image.to(model.device, dtype=torch.float16) for image in image_tensor]
+             else:
+@@ -253,7 +238,6 @@
+             inp = prompt
+ 
+             if image is not None:
+-                # first message
+                 if model.config.mm_use_im_start_end:
+                     inp = DEFAULT_IM_START_TOKEN + DEFAULT_IMAGE_TOKEN + DEFAULT_IM_END_TOKEN + '\n' + inp # False
+                 else:
+@@ -261,7 +245,6 @@
+                 conv.append_message(conv.roles[0], inp)
+                 image = None
+             else:
+-                # later messages
+                 conv.append_message(conv.roles[0], inp)
+             conv.append_message(conv.roles[1], None)
+             prompt = conv.get_prompt() #+ "In the image, there is a kitchen with a refrigerator, a sink, and a cup on the counter. The cup is placed on the counter, and there is a backpack nearby. The room appears to be empty, and there are no other objects or people in the scene.\n\nTo bring a clean cup to the person, the robot should first look for a cup. Since the cup is already on the counter, the robot can proceed to pick up the cup. After picking up the cup, the robot should then put the cup into the sink to clean it. Finally, the robot can return the clean cup to the person.\n\nBased on the image, the correct sequence of actions for the robot is (A) Look for a cup, (B) Pick up a cup, and (C) Put the cup into the sink."
+@@ -272,37 +255,33 @@
+             stopping_criteria = KeywordsStoppingCriteria(keywords, tokenizer, input_ids)
+ 
+ 
+-            with torch.inference_mode():
++            with torch.inference_mode():    #只做推理
+                 output_ids = model.generate(
+                     input_ids,
+                     images=image_tensor,
+                     attention_mask=None,
+-                    do_sample=False,
++                    do_sample=False,    #确定性生成，不随机抽样
+                     max_new_tokens=1,
+                     use_cache=False,
+                     stopping_criteria=[stopping_criteria],
+-                    output_attentions=True,
++                    output_attentions=True, #要求模型返回注意力信息
+                     output_scores=True,
+                     return_dict_in_generate=True,
+                     )
+-            
++
+ 
+             output = tokenizer.decode(output_ids['sequences'][0, input_ids.shape[1]:],skip_spectial_tokens=True).strip().replace("</s>","")
+             outputs.append(output)
+             print(output)
+-        
++
+ 
+         return outputs
+-    
+-
+-    # %%
++
++
+     # inference and compute cider scores
+     oakvqa_val_inference_outputs = inference(valid_prompt,valid_images)
+ 
+ 
+-
+-    # %%
+-    # compute acc
+ 
+     def compute_acc(model_output,correct_anwser):
+         correct = 0
+@@ -310,10 +289,8 @@
+             if correct_anwser[i] in model_output[i]:
+                 correct += 1
+         return correct/len(model_output)
+-    # %%
+-
+-
+-    # %%
++
++
+     acc = compute_acc(oakvqa_val_inference_outputs,valid_anwser_options)
+ 
+     output_path = pargs.output_path
+--- a/src/transformers/src/transformers/models/llama/modeling_llama.py
++++ b/src/transformers/src/transformers/models/llama/modeling_llama.py
+@@ -371,40 +371,26 @@
+         return attn_output, attn_weights, past_key_value
+ 
+ 
+-class LlamaDecoderLayer(nn.Module):
++class LlamaDecoderLayer(nn.Module): #一个Transformer Decoder层
+     def __init__(self, config: LlamaConfig):
+         super().__init__()
+         self.hidden_size = config.hidden_size
+         self.self_attn = LlamaAttention(config=config)
+         self.mlp = LlamaMLP(config)
+-        self.input_layernorm = LlamaRMSNorm(config.hidden_size, eps=config.rms_norm_eps)
+-        self.post_attention_layernorm = LlamaRMSNorm(config.hidden_size, eps=config.rms_norm_eps)
++        self.input_layernorm = LlamaRMSNorm(config.hidden_size, eps=config.rms_norm_eps)    #attention前的归一化
++        self.post_attention_layernorm = LlamaRMSNorm(config.hidden_size, eps=config.rms_norm_eps)   #MLP前的归一化
+ 
+     def forward(
+         self,
+         hidden_states: torch.Tensor,
+-        attention_mask: Optional[torch.Tensor] = None,
+-        position_ids: Optional[torch.LongTensor] = None,
++        attention_mask: Optional[torch.Tensor] = None,  #默认None
++        position_ids: Optional[torch.LongTensor] = None,    #token位置编号
+         past_key_value: Optional[Tuple[torch.Tensor]] = None,
+         output_attentions: Optional[bool] = False,
+         use_cache: Optional[bool] = False,
+     ) -> Tuple[torch.FloatTensor, Optional[Tuple[torch.FloatTensor, torch.FloatTensor]]]:
+-        """
+-        Args:
+-            hidden_states (`torch.FloatTensor`): input to the layer of shape `(batch, seq_len, embed_dim)`
+-            attention_mask (`torch.FloatTensor`, *optional*): attention mask of size
+-                `(batch, 1, tgt_len, src_len)` where padding elements are indicated by very large negative values.
+-            output_attentions (`bool`, *optional*):
+-                Whether or not to return the attentions tensors of all attention layers. See `attentions` under
+-                returned tensors for more detail.
+-            use_cache (`bool`, *optional*):
+-                If set to `True`, `past_key_values` key value states are returned and can be used to speed up decoding
+-                (see `past_key_values`).
+-            past_key_value (`Tuple(torch.FloatTensor)`, *optional*): cached past key and value projection states
+-        """
+-
+-        residual = hidden_states
+-
++
++        residual = hidden_states    #原始输入
+         hidden_states = self.input_layernorm(hidden_states)
+ 
+         # Self Attention
+@@ -413,22 +399,20 @@
+             attention_mask=attention_mask,
+             position_ids=position_ids,
+             past_key_value=past_key_value,
+-            output_attentions=output_attentions,
++            output_attentions=output_attentions,    #True时输出self_attn_weights
+             use_cache=use_cache,
+         )
+-        hidden_states = residual + hidden_states
++        hidden_states = residual + hidden_states    #第一次残差链接
+ 
+         # Fully Connected
+         residual = hidden_states
+         hidden_states = self.post_attention_layernorm(hidden_states)
+         hidden_states = self.mlp(hidden_states)
+-        hidden_states = residual + hidden_states
++        hidden_states = residual + hidden_states    #第二次残差链接
+ 
+         outputs = (hidden_states,)
+-
+         if output_attentions:
+             outputs += (self_attn_weights,)
+-
+         if use_cache:
+             outputs += (present_key_value,)
+ 
+@@ -543,42 +527,36 @@
+ """
+ 
+ 
+-@add_start_docstrings(
+-    "The bare LLaMA Model outputting raw hidden-states without any specific head on top.",
++@add_start_docstrings(  #不带任何特定输出头的基础 LLaMA 模型，输出原始隐藏状态
+     LLAMA_START_DOCSTRING,
+ )
+-class LlamaModel(LlamaPreTrainedModel):
+-    """
+-    Transformer decoder consisting of *config.num_hidden_layers* layers. Each layer is a [`LlamaDecoderLayer`]
+-
+-    Args:
+-        config: LlamaConfig
+-    """
+-
++class LlamaModel(LlamaPreTrainedModel): #继承LlamaPreTrainedModel
++    #由config.num_hidden_layers个Transformer decoder layer组成的模型，每层是一个LlamaDecoderLayer
+     def __init__(self, config: LlamaConfig):
+-        super().__init__(config)
+-        self.padding_idx = config.pad_token_id
+-        self.vocab_size = config.vocab_size
+-
+-        self.embed_tokens = nn.Embedding(config.vocab_size, config.hidden_size, self.padding_idx)
+-        self.layers = nn.ModuleList([LlamaDecoderLayer(config) for _ in range(config.num_hidden_layers)])
+-        self.norm = LlamaRMSNorm(config.hidden_size, eps=config.rms_norm_eps)
++        super().__init__(config)    #调用父类初始化办法
++        self.padding_idx = config.pad_token_id  #padding token编号
++        self.vocab_size = config.vocab_size #vocabulary
++
++        self.embed_tokens = nn.Embedding(   #Token ID → 向量表示
++                            config.vocab_size,
++                            config.hidden_size,
++                            self.padding_idx)
++        self.layers = nn.ModuleList(    #创建Transformer Decoder layers，nn.ModuleList 是 PyTorch 中用于保存神经网络模块的容器
++                    [LlamaDecoderLayer(config) for _ in range(config.num_hidden_layers)])
++        self.norm = LlamaRMSNorm(   #均方根归一化
++                    config.hidden_size, eps=config.rms_norm_eps)
+ 
+         self.gradient_checkpointing = False
+-        # Initialize weights and apply final processing
+-        self.post_init()
+-
+-
++        self.post_init()    # Initialize weights and apply final processing
+         self.config = config
+-
+ 
+         self.use_fast_v = config.use_fast_v
+         self.fast_v_sys_length = config.fast_v_sys_length
+         self.fast_v_image_token_length = config.fast_v_image_token_length
+-        self.fast_v_attention_rank = config.fast_v_attention_rank
+-        self.fast_v_agg_layer = config.fast_v_agg_layer
+-        self.fast_v_inplace = config.fast_v_inplace
+-    
++        self.fast_v_attention_rank = config.fast_v_attention_rank   #保留的视觉token数量
++        self.fast_v_agg_layer = config.fast_v_agg_layer #K
++        self.fast_v_inplace = config.fast_v_inplace #是否通过实际缩短序列的方式进行裁剪，和mask相对
++
+     def reset_fastv(self):
+         self.use_fast_v = self.config.use_fast_v
+         self.fast_v_sys_length = self.config.fast_v_sys_length
+@@ -586,8 +564,6 @@
+         self.fast_v_attention_rank = self.config.fast_v_attention_rank
+         self.fast_v_agg_layer = self.config.fast_v_agg_layer
+         self.fast_v_inplace = self.config.fast_v_inplace
+-
+-
+ 
+     def get_input_embeddings(self):
+         return self.embed_tokens
+@@ -625,35 +601,35 @@
+         input_ids: torch.LongTensor = None,
+         attention_mask: Optional[torch.Tensor] = None,
+         position_ids: Optional[torch.LongTensor] = None,
+-        past_key_values: Optional[List[torch.FloatTensor]] = None,
++        past_key_values: Optional[List[torch.FloatTensor]] = None,  #历史kv cache
+         inputs_embeds: Optional[torch.FloatTensor] = None,
+         use_cache: Optional[bool] = None,
+         output_attentions: Optional[bool] = None,
+         output_hidden_states: Optional[bool] = None,
+         return_dict: Optional[bool] = None,
+-    ) -> Union[Tuple, BaseModelOutputWithPast]:
+-        output_attentions = output_attentions if output_attentions is not None else self.config.output_attentions
+-        output_hidden_states = (
++    ) -> Union[Tuple, BaseModelOutputWithPast]: #返回元组/BaseModelOutputWithPast
++
++        output_attentions = output_attentions if output_attentions is not None else self.config.output_attentions   #调用Forward时如果没指定，就用模型配置中的默认值
++        output_hidden_states = (    #调试
+             output_hidden_states if output_hidden_states is not None else self.config.output_hidden_states
+         )
+         use_cache = use_cache if use_cache is not None else self.config.use_cache
+-
+         return_dict = return_dict if return_dict is not None else self.config.use_return_dict
+ 
+-        # retrieve input_ids and inputs_embeds
++        #输入预处理
+         if input_ids is not None and inputs_embeds is not None:
+             raise ValueError("You cannot specify both decoder_input_ids and decoder_inputs_embeds at the same time")
+         elif input_ids is not None:
+-            batch_size, seq_length = input_ids.shape
++            batch_size, seq_length = input_ids.shape    #(batch, seq_len)
+         elif inputs_embeds is not None:
+-            batch_size, seq_length, _ = inputs_embeds.shape
++            batch_size, seq_length, _ = inputs_embeds.shape #(batch, seq_len, embed_dim)
+         else:
+             raise ValueError("You have to specify either decoder_input_ids or decoder_inputs_embeds")
+ 
+-        seq_length_with_past = seq_length
+-        past_key_values_length = 0
+-
+-        if past_key_values is not None:
++        seq_length_with_past = seq_length   #当前输入token数量
++        past_key_values_length = 0  #当前token+历史kv cache的token数量
++
++        if past_key_values is not None: #使用kv cache，(batch,\ num\_heads,\ past\_length,\ head\_dim)
+             past_key_values_length = past_key_values[0][0].shape[2]
+             seq_length_with_past = seq_length_with_past + past_key_values_length
+ 
+@@ -668,18 +644,16 @@
+ 
+         if inputs_embeds is None:
+             inputs_embeds = self.embed_tokens(input_ids)
+-        # embed positions
+         if attention_mask is None:
+             attention_mask = torch.ones(
+                 (batch_size, seq_length_with_past), dtype=torch.bool, device=inputs_embeds.device
+             )
+-        attention_mask = self._prepare_decoder_attention_mask(
++        attention_mask = self._prepare_decoder_attention_mask(  #把输入掩码转换为适用于decoder注意力计算的形式
+             attention_mask, (batch_size, seq_length), inputs_embeds, past_key_values_length
+         )
+-
+         hidden_states = inputs_embeds
+ 
+-        if self.gradient_checkpointing and self.training:
++        if self.gradient_checkpointing and self.training:   #训练吧
+             if use_cache:
+                 logger.warning_once(
+                     "`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`..."
+@@ -690,12 +664,11 @@
+         all_hidden_states = () if output_hidden_states else None
+         all_self_attns = () if output_attentions else None
+         next_decoder_cache = () if use_cache else None
+-
+         device = input_ids.device if input_ids is not None else inputs_embeds.device
+ 
+         for idx, decoder_layer in enumerate(self.layers):
+             if output_hidden_states:
+-                all_hidden_states += (hidden_states,)
++                all_hidden_states += (hidden_states,)   #元组拼接
+ 
+             past_key_value = past_key_values[idx] if past_key_values is not None else None
+             if self.gradient_checkpointing and self.training:
+@@ -715,53 +688,35 @@
+             else:
+ 
+                 USE_FAST_V = self.use_fast_v
+-                SYS_LENGTH= self.fast_v_sys_length
++                SYS_LENGTH= self.fast_v_sys_length  #图像token前的序列长度
+                 IMAGE_TOKEN_LENGTH = self.fast_v_image_token_length
+-                ATTENTION_RANK = self.fast_v_attention_rank
+-                AGG_LAYER = self.fast_v_agg_layer
++                ATTENTION_RANK = self.fast_v_attention_rank #保留的视觉token数
++                AGG_LAYER = self.fast_v_agg_layer   #裁剪层
+                 FASTV_INPLACE = self.fast_v_inplace
+-                
++
+                 if AGG_LAYER:
+                     assert AGG_LAYER > 0 , "K should be larger than 0"
+ 
+-                
+-
+-                # FastV Token Rerank, Token Drop Implementation, KV-Cache not supported
+-                if USE_FAST_V and FASTV_INPLACE:
+-                    #print("using inplace")
+-
+-                    if idx<AGG_LAYER:
++                if USE_FAST_V and FASTV_INPLACE:    #直接删除token裁剪(不支持kv cache)
++                    if idx<AGG_LAYER:   #不裁剪
+                         new_attention_mask = attention_mask
+-
+                     elif idx==AGG_LAYER:
+-                        # compute pruned tokens, generate fastv sign
+-                        last_layer_attention = layer_outputs[1]
+-                        # compute average attention over different head
+-                        last_layer_attention_avg = torch.mean(last_layer_attention, dim=1)[0]
+-                        # generate new attention mask based on the average attention, sample the top ATTENTION_RANK tokens with highest attention
+-                        last_layer_attention_avg_last_tok = last_layer_attention_avg[-1]
+-                        # get the attention in image token
+-                        last_layer_attention_avg_last_tok_image = last_layer_attention_avg_last_tok[SYS_LENGTH:SYS_LENGTH+IMAGE_TOKEN_LENGTH]
+-                        # get the indexs of the top ATTENTION_RANK tokens
++                        last_layer_attention = layer_outputs[1] #(batch,num_heads,query_len,key_len)
++                        last_layer_attention_avg = torch.mean(last_layer_attention, dim=1)[0]   #对多个注意力头取平均
++                        last_layer_attention_avg_last_tok = last_layer_attention_avg[-1]    #最后一个token所得注意力分数(和论文不一样！)
++                        last_layer_attention_avg_last_tok_image = last_layer_attention_avg_last_tok[SYS_LENGTH:SYS_LENGTH+IMAGE_TOKEN_LENGTH]   #视觉token注意力分数
+                         top_attention_rank_index = last_layer_attention_avg_last_tok_image.topk(ATTENTION_RANK).indices + SYS_LENGTH
+-                        # keep index
++                        # 裁剪
+                         keep_indexs = torch.cat( (torch.arange(SYS_LENGTH,device=device), top_attention_rank_index, torch.arange(SYS_LENGTH+IMAGE_TOKEN_LENGTH,seq_length_with_past,device=device)))
+-                        # sort index
+-                        keep_indexs = keep_indexs.sort().values
+-                        # update seq length
++                        keep_indexs = keep_indexs.sort().values #topk返回的索引top_attention_rank_index通常按注意力分数排序
+                         new_seq_length = keep_indexs.shape[0]
+-                        # filter hidden states
+-                        hidden_states = hidden_states[:,keep_indexs,:]
+-                        # update position ids
+-                        position_ids = keep_indexs.unsqueeze(0)
+-                        # update attention mask
++                        hidden_states = hidden_states[:,keep_indexs,:]  #第二个维度只保留指定索引对应token
++                        position_ids = keep_indexs.unsqueeze(0) #(1,new_seq_length),使用保留token的原始位置编号
+                         new_attention_mask = self._prepare_decoder_attention_mask(
+                             None, (batch_size, new_seq_length), inputs_embeds, 0
+                         )
+ 
+-
+-                # FastV Token Rerank, Attention Mask Implementation
+-                elif USE_FAST_V:
++                elif USE_FAST_V:    #mask剪裁
+                     if idx<AGG_LAYER:
+                         new_attention_mask = torch.ones(
+                             (batch_size, seq_length_with_past), dtype=torch.bool, device=inputs_embeds.device
+@@ -769,45 +724,40 @@
+                         new_attention_mask = self._prepare_decoder_attention_mask(
+                             new_attention_mask, (batch_size, seq_length), inputs_embeds, past_key_values_length
+                         )
+-                        
+                     elif idx==AGG_LAYER:
+                         if idx!=0:
+                             last_layer_attention = layer_outputs[1]
+-                            # compute average attention over different head
+                             last_layer_attention_avg = torch.mean(last_layer_attention, dim=1)[0]
+-                            # generate new attention mask based on the average attention, sample the top ATTENTION_RANK tokens with highest attention
+                             last_layer_attention_avg_last_tok = last_layer_attention_avg[-1]
+-                            # get the attention in image token
+                             last_layer_attention_avg_last_tok_image = last_layer_attention_avg_last_tok[SYS_LENGTH:SYS_LENGTH+IMAGE_TOKEN_LENGTH]
+-                            # get the indexs of the top ATTENTION_RANK tokens
+                             top_attention_rank_index = last_layer_attention_avg_last_tok_image.topk(ATTENTION_RANK).indices + SYS_LENGTH
+-                            # generate new attention mask
++                            # 生成新attention mask
+                             gen_attention_mask = torch.ones((batch_size, seq_length_with_past), dtype=torch.bool, device=inputs_embeds.device)
+-                            gen_attention_mask[:,SYS_LENGTH:SYS_LENGTH+IMAGE_TOKEN_LENGTH] = False
+-                            gen_attention_mask[:,top_attention_rank_index] = True
++                            gen_attention_mask[:,SYS_LENGTH:SYS_LENGTH+IMAGE_TOKEN_LENGTH] = False  #视觉token全设为false
++                            gen_attention_mask[:,top_attention_rank_index] = True   #topk视觉token重新设为true
+ 
+                             gen_attention_mask = self._prepare_decoder_attention_mask(
+                                 gen_attention_mask, (batch_size, seq_length), inputs_embeds, past_key_values_length
+                             )
+                             new_attention_mask = gen_attention_mask
+-                        
+-                        else:
++                        else:   #随机剪裁
+                             gen_attention_mask = torch.ones((batch_size, seq_length_with_past), dtype=torch.bool, device=inputs_embeds.device)
+ 
+                             rand_image_attention_mask = [1]*ATTENTION_RANK + [0]*(IMAGE_TOKEN_LENGTH-ATTENTION_RANK)
+                             random.shuffle(rand_image_attention_mask)
+ 
+-                            gen_attention_mask[:, SYS_LENGTH:SYS_LENGTH+IMAGE_TOKEN_LENGTH] = torch.tensor(rand_image_attention_mask, dtype=attention_mask.dtype, device=inputs_embeds.device)
++                            gen_attention_mask[:, SYS_LENGTH:SYS_LENGTH+IMAGE_TOKEN_LENGTH] = torch.tensor(
++                                                                                                rand_image_attention_mask,
++                                                                                                dtype=attention_mask.dtype,
++                                                                                                device=inputs_embeds.device)
+                             gen_attention_mask = self._prepare_decoder_attention_mask(
+                                 gen_attention_mask, (batch_size, seq_length), inputs_embeds, past_key_values_length
+                             )
+                             new_attention_mask = gen_attention_mask
+-
+-
+                     else:
+                         new_attention_mask = gen_attention_mask
+-                
+-                else: 
++
++                else:
+                     new_attention_mask = attention_mask
+ 
+                 # print(idx,hidden_states.shape,new_attention_mask.shape,position_ids.shape)

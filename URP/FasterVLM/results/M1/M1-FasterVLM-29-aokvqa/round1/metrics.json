@@ -1,0 +1,28 @@
+{
+  "configuration": {
+    "case": "M1-FasterVLM-29-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 29,
+    "strategy": "original",
+    "seed": null
+  },
+  "summary": {
+    "experiment": "M1",
+    "method": "FasterVLM",
+    "model": "LLaVA-1.5-7B",
+    "dataset": "A-OKVQA validation",
+    "samples": 1145,
+    "correct": 802,
+    "accuracy": 0.7004366812227074,
+    "requested_visual_tokens": 29,
+    "vision_encoder_dtype": "torch.float16",
+    "reported_visual_tokens": [
+      "29"
+    ],
+    "mean_generate_seconds": 0.09984724257084415,
+    "median_generate_seconds": 0.10495867719873786,
+    "max_peak_allocated_mib": 4699.5703125
+  }
+}

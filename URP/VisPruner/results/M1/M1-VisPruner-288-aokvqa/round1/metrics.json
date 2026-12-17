@@ -1,0 +1,30 @@
+{
+  "configuration": {
+    "case": "M1-VisPruner-288-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "7b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.5
+  },
+  "summary": {
+    "experiment": "M1",
+    "method": "VisPruner",
+    "dataset": "A-OKVQA validation",
+    "samples": 1145,
+    "correct": 874,
+    "accuracy": 0.7633187772925765,
+    "requested_visual_tokens": 288,
+    "important_ratio": 0.5,
+    "warmup_samples": 5,
+    "timing_scope": "synchronized model.generate including image encoding; excludes data loading, preprocessing, tokenization and model loading",
+    "reported_visual_tokens": [
+      "288"
+    ],
+    "mean_generate_seconds": 0.18810788511286397,
+    "median_generate_seconds": 0.1896563288755715,
+    "max_peak_allocated_mib": 5057.0556640625
+  }
+}

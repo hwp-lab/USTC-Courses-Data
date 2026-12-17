@@ -1,0 +1,21 @@
+{
+  "experiment": "A1",
+  "legacy_experiment": "A3",
+  "method": "FastV",
+  "dataset": "nocaps",
+  "model": "LLaVA-1.5-7B",
+  "strategy": "random",
+  "kept_visual_tokens": 288,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "selection_position": "第 2 个 LLM 层的图像 token 选择处，替换注意力 top-k",
+  "means": {
+    "quality_x100": 97.14691641179832,
+    "mean_seconds": 3.1263507491952427,
+    "median_seconds": 3.00178607685181,
+    "peak_allocated_mib": 5171.98779296875
+  }
+}

@@ -1,0 +1,177 @@
+[
+  {
+    "case": "M2-VisPruner-144-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "13b",
+    "keep": 144,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "M2-VisPruner-144-nocaps",
+    "run": "round1",
+    "dataset": "nocaps",
+    "model": "13b",
+    "keep": 144,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "M2-VisPruner-144-pope",
+    "run": "round1",
+    "dataset": "pope",
+    "model": "13b",
+    "keep": 144,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.5,
+    "layer": 2
+  },
+  {
+    "case": "M2-VisPruner-288-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "13b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "M2-VisPruner-288-aokvqa",
+    "run": "round2",
+    "dataset": "aokvqa",
+    "model": "13b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "M2-VisPruner-288-aokvqa",
+    "run": "round3",
+    "dataset": "aokvqa",
+    "model": "13b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "M2-VisPruner-288-nocaps",
+    "run": "round1",
+    "dataset": "nocaps",
+    "model": "13b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "M2-VisPruner-288-pope",
+    "run": "round1",
+    "dataset": "pope",
+    "model": "13b",
+    "keep": 288,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.5,
+    "layer": 2
+  },
+  {
+    "case": "M2-VisPruner-29-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "13b",
+    "keep": 29,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "M2-VisPruner-29-nocaps",
+    "run": "round1",
+    "dataset": "nocaps",
+    "model": "13b",
+    "keep": 29,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "M2-VisPruner-29-pope",
+    "run": "round1",
+    "dataset": "pope",
+    "model": "13b",
+    "keep": 29,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.5,
+    "layer": 2
+  },
+  {
+    "case": "M2-VisPruner-576-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "13b",
+    "keep": 576,
+    "strategy": "baseline",
+    "seed": null,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "M2-VisPruner-576-nocaps",
+    "run": "round1",
+    "dataset": "nocaps",
+    "model": "13b",
+    "keep": 576,
+    "strategy": "baseline",
+    "seed": null,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "M2-VisPruner-576-pope",
+    "run": "round1",
+    "dataset": "pope",
+    "model": "13b",
+    "keep": 576,
+    "strategy": "baseline",
+    "seed": null,
+    "important_ratio": 0.5,
+    "layer": 2
+  },
+  {
+    "case": "M2-VisPruner-58-aokvqa",
+    "run": "round1",
+    "dataset": "aokvqa",
+    "model": "13b",
+    "keep": 58,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "M2-VisPruner-58-nocaps",
+    "run": "round1",
+    "dataset": "nocaps",
+    "model": "13b",
+    "keep": 58,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.5
+  },
+  {
+    "case": "M2-VisPruner-58-pope",
+    "run": "round1",
+    "dataset": "pope",
+    "model": "13b",
+    "keep": 58,
+    "strategy": "original",
+    "seed": null,
+    "important_ratio": 0.5,
+    "layer": 2
+  }
+]

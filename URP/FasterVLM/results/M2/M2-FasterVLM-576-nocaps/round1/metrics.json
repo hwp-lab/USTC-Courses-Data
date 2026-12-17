@@ -1,0 +1,54 @@
+{
+  "configuration": {
+    "case": "M2-FasterVLM-576-nocaps",
+    "run": "round1",
+    "dataset": "nocaps",
+    "model": "13b",
+    "keep": 576,
+    "strategy": "baseline",
+    "seed": null
+  },
+  "aggregate": {
+    "method": "FasterVLM",
+    "dataset": "nocaps",
+    "model_size": "13b",
+    "samples": 1000,
+    "visual_tokens": 576,
+    "visual_pruning": false,
+    "warmup_samples": 5,
+    "quality_x100": 106.20818441136575,
+    "mean_seconds": 1.0521150719169527,
+    "median_seconds": 1.0314288001973182,
+    "peak_allocated_mib": 8643.10888671875
+  },
+  "summary": {
+    "experiment": "M4",
+    "method": "FasterVLM",
+    "dataset": "NoCaps validation",
+    "seed": 45,
+    "sample_count": 1000,
+    "prompt": "Describe the image in one sentence.",
+    "vision_encoder_dtype": "torch.float16",
+    "load_4bit": true,
+    "use_cache": true,
+    "do_sample": false,
+    "max_new_tokens": 64,
+    "warmup_samples": 5,
+    "image_token_start": 35,
+    "image_token_count": 576,
+    "kept_visual_tokens": 576,
+    "llm_attention_class": "LlamaSdpaAttention",
+    "versions": {
+      "torch": "2.1.2",
+      "transformers": "4.37.2",
+      "bitsandbytes": "0.45.5"
+    },
+    "mean_seconds": 1.0521150719169527,
+    "median_seconds": 1.0314288001973182,
+    "max_peak_allocated_mib": 8643.10888671875,
+    "mean_generated_tokens": 18.574,
+    "timing_scope": "CUDA-synchronized generation including image encoding and pruning; excludes loading, preprocessing, tokenization and CIDEr",
+    "cider": 1.0620818441136575,
+    "cider_x100": 106.20818441136575
+  }
+}
